@@ -42,8 +42,8 @@ export function webUrl(value, base) {
 
 export function uniqueProjects(projects) {
   const urls = new Set();
-  return [...projects].sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)) ||
-    (a.priority ?? 1000) - (b.priority ?? 1000) ||
+  const date = project => Date.parse(project.publishedAt) || Date.parse(project.createdAt) || 0;
+  return [...projects].sort((a, b) => date(b) - date(a) ||
     a.title.localeCompare(b.title, 'en') || a.id.localeCompare(b.id, 'en'))
     .filter(project => {
       const url = new URL(project.url);

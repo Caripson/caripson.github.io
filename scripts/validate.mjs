@@ -44,9 +44,9 @@ try {
   assert.equal(new Set(list.itemListElement.map(item => item.item.url)).size, cards);
   assert.equal(await page.locator('h1').count(), 1);
   assert.equal(await page.locator('article h2').count(), cards);
-  const radio = await page.locator('#project-menyradio').count();
-  assert(radio <= 1);
-  if (radio) assert.equal(await page.locator('.featured h2').textContent(), 'Menyradio');
+  const titles = list.itemListElement.map(item => item.item.name);
+  assert.deepEqual(await page.locator('article h2').allTextContents(), titles);
+  assert.equal(await page.locator('.featured h2').textContent(), titles[0]);
   await page.keyboard.press('Tab');
   assert.equal(await page.evaluate(() => document.activeElement.textContent), 'Skip to content');
   await page.keyboard.press('Enter');

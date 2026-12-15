@@ -51,14 +51,41 @@ async function body(response, limit) {
   return Buffer.concat(chunks, length);
 }
 
-async function repositories() {
-  const repos = [];
-  let page = 1;
-  while (true) {
-    const { data, link } = await github(`/users/${owner}/repos?type=owner&per_page=100&page=${page++}`);
-    if (!Array.isArray(data)) throw new Error('Invalid GitHub repository list');
-    repos.push(...data);
-    if (!link?.includes('rel="next"')) return repos;
+async function githubList(path, publicRetry = false) {
+  const url = new URL(path, apiOrigin);
+  const items = [];
+  url.searchParams.set('per_page', '100');
+  for (let page = 1; ; page++) {
+    url.searchParams.set('page', page);
+    const { data, link } = await github(url.pathname + url.search, publicRetry);
+    if (!Array.isArray(data)) throw new Error(`Invalid GitHub list for ${path}`);
+    items.push(...data);
+    if (!link?.includes('rel="next"')) return items;
+  }
+}
+
+async function firstPublication(repo) {
+  const path = `/repos/${owner}/${encodeURIComponent(repo.name)}/deployments`;
+  try {
+    const deployments = await githubList(`${path}?environment=github-pages`, true);
+    deployments.sort((a, b) => a.created_at.localeCompare(b.created_at));
+    let publishedAt;
+    for (const deployment of deployments) {
+      if (publishedAt && deployment.created_at >= publishedAt) break;
+      const statuses = await githubList(`${path}/${deployment.id}/statuses`, true);
+      // Older deployments can retain only the inactive status added when they were replaced.
+      if (statuses.length && statuses.every(status => status.state === 'inactive')) {
+        publishedAt = deployment.created_at;
+      }
+      for (const status of statuses) {
+        if (status.state === 'success' && (!publishedAt || status.created_at < publishedAt)) {
+          publishedAt = status.created_at;
+        }
+      }
+    }
+    return publishedAt;
+  } catch (error) {
+    console.warn(`${repo.name} publication history: ${error.message}`);
   }
 }
 
@@ -293,10 +320,13 @@ async function discover(repo) {
     id, repo: repo.name, title, url: site.url, source: repo.html_url,
     description: textOnly(repo.description || pageDescription).slice(0, 260),
     technology: repo.language ? [repo.language] : [], topics: repo.topics ?? [],
-    updated: repo.pushed_at
+    createdAt: repo.created_at, updated: repo.pushed_at
   }, settings);
-  project.image = await projectImage(repo, settings, project, site, old);
-  project.iconFile = await iconFor(repo, settings, old);
+  [project.publishedAt, project.image, project.iconFile] = await Promise.all([
+    old?.publishedAt ?? firstPublication(repo),
+    projectImage(repo, settings, project, site, old),
+    iconFor(repo, settings, old)
+  ]);
   console.log(`${project.title}: ${project.url} (${project.image.kind})`);
   return project;
 }
@@ -304,7 +334,7 @@ async function discover(repo) {
 async function main() {
   let repos;
   try {
-    repos = await repositories();
+    repos = await githubList(`/users/${owner}/repos?type=owner`);
   } catch (error) {
     console.warn(`Discovery unavailable: ${error.message}`);
   }

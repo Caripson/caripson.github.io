@@ -1,6 +1,6 @@
 # Caripson.
 
-A static portfolio for independent software, useful tools and digital experiments. Menyradio leads the site, with an automatically maintained gallery of Caripson’s public GitHub Pages projects.
+A static portfolio for independent software, useful tools and digital experiments. Caripson’s public GitHub Pages projects appear newest first, with the most recently launched project leading the site.
 
 [Live portfolio](https://caripson.github.io/) · [Pages workflow](.github/workflows/pages.yml) · [Project art direction](data/projects.json)
 
@@ -19,7 +19,7 @@ Open [the local preview](http://127.0.0.1:4173/). Run `npm run build` to rebuild
 
 ## Curate a project
 
-Publishing GitHub Pages for a public repository owned by Caripson makes it eligible for the next discovery run. The generator follows GitHub API pagination, reads Pages settings, validates the final public URL and keeps a single entry per published site. It uses the official Pages URL and custom domain, with the standard Pages path as a validated fallback. Repository homepage fields are optional.
+Publishing GitHub Pages for a public repository owned by Caripson makes it eligible for the next discovery run. The generator follows GitHub API pagination, reads Pages settings, validates the final public URL and keeps a single entry per published site. It uses the official Pages URL and custom domain, with the standard Pages path as a validated fallback. Repository homepage fields are optional. The first successful `github-pages` deployment supplies each project’s launch date. If GitHub retains only an inactive status for that deployment, the deployment’s creation date is used. When deployment history is unavailable, the repository creation date is used. Known launch dates are kept in the deployed inventory.
 
 Use the exact repository name as a key in [data/projects.json](data/projects.json). All fields are optional.
 
@@ -32,14 +32,14 @@ Use the exact repository name as a key in [data/projects.json](data/projects.jso
 | `background`, `accent`, `theme` | Six-digit hex colors and a `light` or `dark` art foreground |
 | `imageScale`, `imageAlignment` | Scale from 0.7 to 1.3, and `center`, `top`, `bottom`, `left` or `right` alignment |
 | `imageTreatment` | `framed` by default, `matte` to preserve the full image, or `bleed` for edge-to-edge art |
-| `featured`, `priority`, `layout` | Featured projects sort first, lower priorities come earlier, and layouts include `editorial-feature`, `landscape`, `standard` and `compact` |
+| `layout` | Gallery layouts include `editorial-feature`, `landscape`, `standard` and `compact` |
 | `visible` | Set to `false` to exclude a repository |
 
 Image discovery checks the configured image, a repository file named `portfolio`, `portfolio-cover` or `portfolio-image`, the published page’s Open Graph image, repository screenshots, a Playwright capture, then deterministic typographic artwork. Sharp writes responsive AVIF and WebP files to the local image cache. The main feature keeps the original image aspect ratio. Site assets, fonts, project content and links are delivered locally in the generated page.
 
 ## GitHub Pages and recovery
 
-The original Pages source was **Deploy from a branch → main → /(root)**. This portfolio uses **Settings → Pages → Build and deployment → Source → GitHub Actions**. The production environment is `github-pages`. The workflow runs on pushes to `main`, on Mondays at 05:27 UTC, and on manual dispatch. For cross-repository API rate limits, an optional repository secret named `PORTFOLIO_READ_TOKEN` can supply read access to public Contents and Pages metadata.
+The original Pages source was **Deploy from a branch → main → /(root)**. This portfolio uses **Settings → Pages → Build and deployment → Source → GitHub Actions**. The production environment is `github-pages`. The workflow runs on pushes to `main`, on Mondays at 05:27 UTC, and on manual dispatch. For cross-repository API rate limits, an optional repository secret named `PORTFOLIO_READ_TOKEN` can supply read access to public Contents, Pages and Deployments metadata.
 
 The `portfolio-state` branch is the durable record of the last deployed inventory and the optimized images referenced by it. The build job restores it with read access. The deployment job has Pages and OIDC permissions. A separate job updates the state branch after a successful deployment with Contents write permission.
 

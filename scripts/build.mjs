@@ -6,7 +6,7 @@ import { art, escape as e, origin, output, owner, readJson, state, uniqueProject
 
 const title = 'Caripson — Independent Software Studio';
 const author = 'Johan Caripson';
-const description = 'Independent software, useful tools and digital experiments from Caripson. Explore Menyradio and more projects for the Mac, the web and the command line.';
+const description = 'Independent software, useful tools and digital experiments from Caripson for the Mac, the web and the command line.';
 const icon = '<svg aria-hidden="true" viewBox="0 0 16 16" fill="none" width="14" height="14"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const sun = '<svg class="sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" width="20" height="20"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.4"/><path d="M12 2.5v2m0 15v2M2.5 12h2m15 0h2M5.28 5.28 6.7 6.7m10.6 10.6 1.42 1.42M5.28 18.72 6.7 17.3M17.3 6.7l1.42-1.42" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';
 const moon = '<svg class="moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M20.2 15.4A8.4 8.4 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>';
@@ -14,6 +14,7 @@ const github = `https://github.com/${owner}`;
 const wordmark = '<span class="wordmark">Caripson<span class="wordmark-dot" aria-hidden="true">.</span></span>';
 const verification = 'google8163573ab6e0ae1a.html';
 const variants = new Set(['editorial-feature', 'landscape', 'compact']);
+const wideLayouts = new Set(['editorial-feature', 'landscape']);
 const treatments = new Set(['framed', 'matte', 'bleed']);
 
 function link(url, label, className = '', accessibleName) {
@@ -26,7 +27,7 @@ function media(project, featured) {
   const srcset = format => image.widths.map(width => `${url(width, format)} ${width}w`).join(', ');
   const alt = project.imageAlt || (image.kind === 'artwork' ? `${project.title} typographic artwork` : `${project.title} project preview`);
   const size = featured ? '(max-width: 760px) calc(100vw - 64px), (max-width: 1550px) 56vw, 810px' :
-    project.layout === 'landscape' ? '(max-width: 760px) calc(100vw - 48px), (max-width: 1550px) 56vw, 810px' :
+    wideLayouts.has(project.layout) ? '(max-width: 760px) calc(100vw - 48px), (max-width: 1550px) 56vw, 810px' :
     '(max-width: 760px) calc(100vw - 48px), (max-width: 1550px) 43vw, 640px)';
   return `<picture>
     <source type="image/avif" srcset="${srcset('avif')}" sizes="${size}">
@@ -40,7 +41,7 @@ const scale = `<div class="tuner" aria-hidden="true">
 </div>`;
 
 function card(project, featured = false, solo = false) {
-  const variant = project.featured ? 'editorial-feature' : variants.has(project.layout) ? project.layout : 'standard';
+  const variant = variants.has(project.layout) ? project.layout : 'standard';
   const heading = 'project-' + project.id.replace(/\./g, '-');
   const treatment = treatments.has(project.imageTreatment) ? project.imageTreatment : 'framed';
   const radio = project.id === 'menyradio';
@@ -98,7 +99,7 @@ function structured(projects) {
 }
 
 function galleryCards(gallery) {
-  const full = project => project?.featured || ['landscape', 'editorial-feature'].includes(project?.layout);
+  const full = project => wideLayouts.has(project?.layout);
   let paired = false;
   return gallery.map((project, index) => {
     const solo = !paired && !full(project) && (!gallery[index + 1] || full(gallery[index + 1]));

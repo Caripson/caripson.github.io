@@ -82,7 +82,6 @@ try {
         ...source,
         id: 'fixture-' + index, title: 'Fixture ' + index + ' — ' + source.title,
         url: 'https://example.com/fixture/' + index,
-        featured: false, priority: 2000 + index,
         platform: ['Web', 'Linux', 'Command line'][index % 3],
         layout: ['compact', 'standard', 'landscape'][index % 3]
       };
