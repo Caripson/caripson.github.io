@@ -1,0 +1,111 @@
+name: Build and deploy portfolio
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '27 5 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: portfolio-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Restore last deployed inventory
+        shell: bash
+        run: |
+          remote="https://github.com/${GITHUB_REPOSITORY}.git"
+          inventory_ref="$(git ls-remote "$remote" refs/heads/portfolio-state)"
+          if [[ -n "$inventory_ref" ]]; then
+            git fetch --no-tags --depth=1 "$remote" refs/heads/portfolio-state
+            mkdir -p .portfolio-state
+            git archive FETCH_HEAD | tar -xf - -C .portfolio-state
+          fi
+      - name: Discover, optimize and generate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PORTFOLIO_TOKEN: ${{ secrets.PORTFOLIO_READ_TOKEN }}
+        run: npm run generate
+      - run: npm test
+      - run: npm run validate -- --allow-external-outage
+      - run: npm run qa -- --check
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+      - name: Stage validated state
+        run: |
+          mkdir -p .snapshot/images
+          cp .portfolio-state/inventory.json .snapshot/
+          cp dist/media/* .snapshot/images/
+      - uses: actions/upload-artifact@v6
+        with:
+          name: portfolio-state
+          path: .snapshot/
+          include-hidden-files: true
+          retention-days: 7
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy validated artifact
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  persist:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: portfolio-state
+          path: snapshot
+      - name: Commit the deployed inventory and images
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh auth setup-git --hostname github.com
+          git init -b portfolio-state snapshot
+          cd snapshot
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          inventory_ref="$(git ls-remote origin refs/heads/portfolio-state)"
+          if [[ -n "$inventory_ref" ]]; then
+            git fetch --no-tags --depth=1 origin refs/heads/portfolio-state
+            git reset --mixed FETCH_HEAD
+          fi
+          git add --all
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Save deployed portfolio inventory'
+          git push origin HEAD:refs/heads/portfolio-state

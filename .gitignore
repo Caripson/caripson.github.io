@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.portfolio-state/
+.qa/
+.DS_Store

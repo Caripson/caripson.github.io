@@ -1,0 +1,106 @@
+{
+  "Menyradio": {
+    "title": "Menyradio",
+    "featured": true,
+    "priority": 1,
+    "description": "Swedish radio, right in your menu bar.",
+    "detail": "Listen to Sveriges Radio directly from your Mac. Simple, lightweight and always within reach.",
+    "image": "docs/menyradio.jpg",
+    "imageAlt": "Menyradio’s channel menu open on macOS, showing Sveriges Radio stations P1, P2, P3 and P4",
+    "icon": "docs/ikon.png",
+    "background": "#101021",
+    "accent": "#C2B1FF",
+    "theme": "dark",
+    "layout": "editorial-feature",
+    "platform": "macOS",
+    "technology": [
+      "Objective-C",
+      "Intel & Apple Silicon"
+    ],
+    "visible": true
+  },
+  "ChaosToggle.js": {
+    "title": "ChaosToggle.js",
+    "description": "Playful visual effects you can add to any web page with one script tag.",
+    "platform": "Web",
+    "priority": 10,
+    "background": "#232141",
+    "accent": "#C6B3FF",
+    "theme": "dark",
+    "layout": "landscape",
+    "imageAlignment": "top",
+    "imageAlt": "ChaosToggle.js demo page showing its visual-effect controls"
+  },
+  "dns-checker": {
+    "title": "DNS Checker",
+    "description": "See which DNS resolvers your browser is using.",
+    "platform": "Web",
+    "priority": 20,
+    "background": "#DDE9E3",
+    "accent": "#395D51",
+    "theme": "light",
+    "imageScale": 1.07,
+    "imageAlignment": "top",
+    "imageAlt": "DNS Checker with resolver checks and query history"
+  },
+  "SQLumAI": {
+    "title": "SQLumAI",
+    "description": "A SQL Server proxy that captures query snapshots for building data-quality profiles.",
+    "platform": "SQL Server",
+    "priority": 30,
+    "background": "#DDDFF2",
+    "accent": "#464E79",
+    "theme": "light",
+    "imageAlignment": "top",
+    "imageAlt": "SQLumAI documentation introducing the SQL Server proxy"
+  },
+  "Podcast-Transcription-CLI-Tool": {
+    "title": "Podcast Transcription CLI",
+    "description": "Turn podcast URLs into transcripts with local Whisper or cloud speech recognition.",
+    "platform": "Command line",
+    "priority": 40,
+    "background": "#EAE0D5",
+    "accent": "#794D31",
+    "theme": "light",
+    "layout": "landscape",
+    "imageAlignment": "top",
+    "imageAlt": "Podcast Transcription CLI documentation with installation details and features"
+  },
+  "server-monitor": {
+    "title": "Server Monitor",
+    "description": "Monitor servers and networks with distributed agents and Grafana dashboards.",
+    "platform": "Linux",
+    "priority": 50,
+    "background": "#D8DDDD",
+    "accent": "#53625D",
+    "theme": "light",
+    "image": "dashboard.png",
+    "imageAlt": "Server Monitor Grafana dashboard with system metrics plotted over time",
+    "imageAlignment": "top"
+  },
+  "HTTP-monitoring": {
+    "title": "HTTP Monitoring",
+    "description": "Probe HTTP services and report on their availability.",
+    "platform": "Command line",
+    "priority": 60,
+    "background": "#E7E2D9",
+    "accent": "#704E3B",
+    "theme": "light",
+    "image": "img/kibana-dashboard.png",
+    "imageAlt": "Kibana charts for HTTP service monitoring",
+    "imageTreatment": "matte"
+  },
+  "Linux-disk-optimization": {
+    "title": "Linux Disk Optimization",
+    "description": "Benchmark and tune disk, memory and network performance on Linux.",
+    "platform": "Linux",
+    "priority": 70,
+    "background": "#DBE5F0",
+    "accent": "#385B78",
+    "theme": "light",
+    "layout": "compact",
+    "image": "img/Linux-disk-optimization-after-before-1.png",
+    "imageAlt": "IOzone filesystem benchmark chart comparing Linux performance before and after tuning",
+    "imageTreatment": "matte"
+  }
+}
