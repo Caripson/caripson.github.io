@@ -2,6 +2,204 @@
   "version": 1,
   "projects": [
     {
+      "id": "visualnerve",
+      "repo": "visualnerve",
+      "title": "visualnerve",
+      "url": "https://caripson.github.io/visualnerve/",
+      "source": "https://github.com/Caripson/visualnerve",
+      "description": "Local-first diagrams, data and code analysis, and deterministic process simulation, with a local API and MCP.",
+      "technology": [
+        "TypeScript"
+      ],
+      "topics": [
+        "code-visualization",
+        "data-visualization",
+        "diagrams",
+        "indexeddb",
+        "local-first",
+        "mcp",
+        "mind-map",
+        "process-simulation",
+        "typescript"
+      ],
+      "createdAt": "2026-10-05T08:48:03Z",
+      "updated": "2026-12-15T16:01:33Z",
+      "publishedAt": "2026-12-15T15:28:21Z",
+      "image": {
+        "key": "visualnerve-d3d4af117a6e",
+        "source": "https://caripson.github.io/visualnerve/desktop-dark.webp",
+        "kind": "open-graph",
+        "width": 1920,
+        "height": 1080,
+        "widths": [
+          400,
+          640,
+          960,
+          1448
+        ],
+        "checked": 1797350964955
+      }
+    },
+    {
+      "id": "parse-yoast-sitemap",
+      "repo": "parse-yoast-sitemap",
+      "title": "parse-yoast-sitemap",
+      "url": "https://caripson.github.io/parse-yoast-sitemap/",
+      "source": "https://github.com/Caripson/parse-yoast-sitemap",
+      "description": "Parse yoast sitemap.xml with bash to URL list",
+      "technology": [
+        "Python"
+      ],
+      "topics": [],
+      "createdAt": "2021-07-08T08:18:16Z",
+      "updated": "2026-12-15T15:24:49Z",
+      "publishedAt": "2026-12-15T15:25:18Z",
+      "image": {
+        "key": "parse-yoast-sitemap-45c1e5e9ee23",
+        "source": "https://caripson.github.io/parse-yoast-sitemap/preview.png",
+        "kind": "open-graph",
+        "width": 1200,
+        "height": 630,
+        "widths": [
+          400,
+          640,
+          960,
+          1200
+        ],
+        "checked": 1797349300875
+      }
+    },
+    {
+      "id": "macos-speedup-tool",
+      "repo": "macos-speedup-tool",
+      "title": "macos-speedup-tool",
+      "url": "https://caripson.github.io/macos-speedup-tool/",
+      "source": "https://github.com/Caripson/macos-speedup-tool",
+      "description": "Interactive macOS optimization script to disable background services and animations. Supports auto mode, verification, and module-level undo. Built for Intel-based macOS (Big Sur and later).",
+      "technology": [
+        "Shell"
+      ],
+      "topics": [],
+      "createdAt": "2025-06-19T14:50:31Z",
+      "updated": "2026-12-15T15:23:22Z",
+      "publishedAt": "2026-12-15T15:23:23Z",
+      "image": {
+        "key": "macos-speedup-tool-eca40daa1c5f",
+        "source": "https://caripson.github.io/macos-speedup-tool/share.png",
+        "kind": "open-graph",
+        "width": 1200,
+        "height": 630,
+        "widths": [
+          400,
+          640,
+          960,
+          1200
+        ],
+        "checked": 1797348215035
+      }
+    },
+    {
+      "id": "http-monitoring",
+      "repo": "HTTP-monitoring",
+      "title": "HTTP Monitoring",
+      "url": "https://caripson.github.io/HTTP-monitoring/",
+      "source": "https://github.com/Caripson/HTTP-monitoring",
+      "description": "Measure HTTP request timings from multiple probes and visualize the results in Kibana.",
+      "technology": [
+        "Shell"
+      ],
+      "topics": [],
+      "createdAt": "2017-09-08T14:05:34Z",
+      "updated": "2026-12-15T15:08:28Z",
+      "platform": "Command line",
+      "background": "#1A211E",
+      "accent": "#A3B960",
+      "theme": "dark",
+      "imageAlt": "Probe locations connected across a dark globe",
+      "publishedAt": "2026-12-15T14:49:51Z",
+      "image": {
+        "key": "http-monitoring-31cd57220544",
+        "source": "https://caripson.github.io/HTTP-monitoring/img/network-probes.jpg",
+        "kind": "open-graph",
+        "width": 1200,
+        "height": 900,
+        "widths": [
+          400,
+          640,
+          960,
+          1200
+        ],
+        "checked": 1797347510984
+      }
+    },
+    {
+      "id": "papyrai",
+      "repo": "PapyrAI",
+      "title": "PapyrAI",
+      "url": "https://caripson.github.io/PapyrAI/",
+      "source": "https://github.com/Caripson/PapyrAI",
+      "description": "Turn Markdown repositories and web pages into polished PDFs from the command line.",
+      "technology": [
+        "Python"
+      ],
+      "topics": [],
+      "createdAt": "2025-10-15T09:28:01Z",
+      "updated": "2026-12-15T15:10:21Z",
+      "platform": "Command line",
+      "background": "#DCE7F4",
+      "accent": "#385A9D",
+      "imageAlt": "A cobalt-blue report stacked on ivory sheets of paper",
+      "publishedAt": "2026-12-15T12:24:10Z",
+      "image": {
+        "key": "papyrai-7316899a59c0",
+        "source": "https://caripson.github.io/PapyrAI/assets/paper-to-pdf.jpg",
+        "kind": "open-graph",
+        "width": 1254,
+        "height": 1254,
+        "widths": [
+          400,
+          640,
+          960,
+          1254
+        ],
+        "checked": 1797347511769
+      }
+    },
+    {
+      "id": "proml",
+      "repo": "ProML",
+      "title": "ProML",
+      "url": "https://caripson.github.io/ProML/",
+      "source": "https://github.com/Caripson/ProML",
+      "description": "Define typed inputs, validate model outputs and test prompts in versioned files.",
+      "technology": [
+        "Python"
+      ],
+      "topics": [],
+      "createdAt": "2025-10-02T11:34:22Z",
+      "updated": "2026-12-15T15:11:25Z",
+      "platform": "Command line",
+      "background": "#192B29",
+      "accent": "#75B4A5",
+      "theme": "dark",
+      "imageAlt": "Stacked translucent modules linked by an illuminated signal path",
+      "publishedAt": "2026-12-15T12:00:04Z",
+      "image": {
+        "key": "proml-c128ae1c5ac9",
+        "source": "https://caripson.github.io/ProML/assets/proml-pipeline.webp",
+        "kind": "open-graph",
+        "width": 1448,
+        "height": 1086,
+        "widths": [
+          400,
+          640,
+          960,
+          1448
+        ],
+        "checked": 1797347512242
+      }
+    },
+    {
       "id": "menyradio",
       "repo": "Menyradio",
       "title": "Menyradio",
@@ -13,9 +211,8 @@
         "Intel & Apple Silicon"
       ],
       "topics": [],
+      "createdAt": "2026-12-14T14:31:53Z",
       "updated": "2026-12-15T15:03:12Z",
-      "featured": true,
-      "priority": 1,
       "detail": "Listen to Sveriges Radio directly from your Mac. Simple, lightweight and always within reach.",
       "imageAlt": "Menyradio’s channel menu open on macOS, showing Sveriges Radio stations P1, P2, P3 and P4",
       "background": "#101021",
@@ -25,6 +222,7 @@
       "platform": "macOS",
       "visible": true,
       "imageSetting": "docs/menyradio.jpg",
+      "publishedAt": "2026-12-14T15:02:40Z",
       "image": {
         "key": "menyradio-7da07b68d5f3",
         "source": "https://raw.githubusercontent.com/Caripson/Menyradio/main/docs/menyradio.jpg",
@@ -52,15 +250,16 @@
         "TypeScript"
       ],
       "topics": [],
+      "createdAt": "2026-04-07T19:04:21Z",
       "updated": "2026-12-15T15:03:35Z",
       "platform": "Web",
-      "priority": 10,
       "background": "#232141",
       "accent": "#C6B3FF",
       "theme": "dark",
       "layout": "landscape",
       "imageAlignment": "top",
       "imageAlt": "ChaosToggle.js demo page showing its visual-effect controls",
+      "publishedAt": "2026-04-08T11:06:17Z",
       "image": {
         "key": "chaostoggle.js-8bc98ccba2ca",
         "source": "https://caripson.github.io/ChaosToggle.js/",
@@ -74,74 +273,6 @@
           1280
         ],
         "checked": 1797347511245
-      }
-    },
-    {
-      "id": "dns-checker",
-      "repo": "dns-checker",
-      "title": "DNS Checker",
-      "url": "https://caripson.github.io/dns-checker/",
-      "source": "https://github.com/Caripson/dns-checker",
-      "description": "Look up DNS records with Cloudflare or Google and check IPv4 addresses against SpamCop.",
-      "technology": [
-        "JavaScript"
-      ],
-      "topics": [],
-      "updated": "2026-12-15T15:04:15Z",
-      "platform": "Web",
-      "priority": 20,
-      "background": "#DDE9E3",
-      "accent": "#395D51",
-      "theme": "light",
-      "imageScale": 1.07,
-      "imageAlignment": "top",
-      "imageAlt": "DNS Checker with resolver checks and query history",
-      "image": {
-        "key": "dns-checker-704d942534af",
-        "source": "https://caripson.github.io/dns-checker/",
-        "kind": "capture",
-        "width": 1280,
-        "height": 900,
-        "widths": [
-          400,
-          640,
-          960,
-          1280
-        ],
-        "checked": 1797347511161
-      }
-    },
-    {
-      "id": "sqlumai",
-      "repo": "SQLumAI",
-      "title": "SQLumAI",
-      "url": "https://caripson.github.io/SQLumAI/",
-      "source": "https://github.com/Caripson/SQLumAI",
-      "description": "Monitor data quality in dry-run mode and enforce approved rules with an open-source SQL Server proxy.",
-      "technology": [
-        "Python"
-      ],
-      "topics": [],
-      "updated": "2026-12-15T14:49:44Z",
-      "platform": "SQL Server",
-      "priority": 30,
-      "background": "#1D2616",
-      "accent": "#A8C85E",
-      "theme": "dark",
-      "imageAlt": "A graphite database stack intersected by a green data plane",
-      "image": {
-        "key": "sqlumai-313d3c191987",
-        "source": "https://caripson.github.io/SQLumAI/assets/database-hero.webp",
-        "kind": "open-graph",
-        "width": 1440,
-        "height": 960,
-        "widths": [
-          400,
-          640,
-          960,
-          1440
-        ],
-        "checked": 1797346898077
       }
     },
     {
@@ -161,14 +292,15 @@
         "transcribe-audio-files",
         "transcription"
       ],
+      "createdAt": "2025-08-07T06:56:39Z",
       "updated": "2026-12-15T15:06:47Z",
       "platform": "Command line",
-      "priority": 40,
       "background": "#E0E7D7",
       "accent": "#3D5841",
       "theme": "light",
       "layout": "landscape",
       "imageAlt": "A studio microphone beside a green audio waveform",
+      "publishedAt": "2025-10-10T19:29:52Z",
       "image": {
         "key": "podcast-transcription-cli-tool-1e97c396fcfa",
         "source": "https://caripson.github.io/Podcast-Transcription-CLI-Tool/img/podcast-microphone.webp",
@@ -185,87 +317,73 @@
       }
     },
     {
-      "id": "server-monitor",
-      "repo": "server-monitor",
-      "title": "Server Monitor",
-      "url": "https://caripson.github.io/server-monitor/",
-      "source": "https://github.com/Caripson/server-monitor",
-      "description": "Measure HTTP and ping latency from your own machines and compare results in Grafana.",
+      "id": "sqlumai",
+      "repo": "SQLumAI",
+      "title": "SQLumAI",
+      "url": "https://caripson.github.io/SQLumAI/",
+      "source": "https://github.com/Caripson/SQLumAI",
+      "description": "Monitor data quality in dry-run mode and enforce approved rules with an open-source SQL Server proxy.",
       "technology": [
-        "Shell"
+        "Python"
       ],
-      "topics": [
-        "alerts",
-        "bash",
-        "community",
-        "devops",
-        "docker",
-        "grafana",
-        "influxdb",
-        "latency",
-        "metrics",
-        "monitoring",
-        "network",
-        "observability",
-        "open-source",
-        "python",
-        "self-hosted",
-        "server"
-      ],
-      "updated": "2026-12-15T15:06:54Z",
-      "platform": "Linux",
-      "priority": 50,
-      "background": "#EAE2D9",
-      "accent": "#7D5140",
-      "theme": "light",
-      "imageAlt": "Illuminated server racks inside a data center",
-      "imageSetting": "https://caripson.github.io/server-monitor/assets/one-page/server-racks.webp",
+      "topics": [],
+      "createdAt": "2025-08-21T06:43:41Z",
+      "updated": "2026-12-15T14:49:44Z",
+      "platform": "SQL Server",
+      "background": "#1D2616",
+      "accent": "#A8C85E",
+      "theme": "dark",
+      "imageAlt": "A graphite database stack intersected by a green data plane",
+      "publishedAt": "2025-08-21T18:18:01Z",
       "image": {
-        "key": "server-monitor-fd7369c14155",
-        "source": "https://caripson.github.io/server-monitor/assets/one-page/server-racks.webp",
-        "kind": "configured",
-        "width": 1320,
-        "height": 880,
+        "key": "sqlumai-313d3c191987",
+        "source": "https://caripson.github.io/SQLumAI/assets/database-hero.webp",
+        "kind": "open-graph",
+        "width": 1440,
+        "height": 960,
         "widths": [
           400,
           640,
           960,
-          1320
+          1440
         ],
-        "checked": 1797347512137
+        "checked": 1797346898077
       }
     },
     {
-      "id": "http-monitoring",
-      "repo": "HTTP-monitoring",
-      "title": "HTTP Monitoring",
-      "url": "https://caripson.github.io/HTTP-monitoring/",
-      "source": "https://github.com/Caripson/HTTP-monitoring",
-      "description": "Measure HTTP request timings from multiple probes and visualize the results in Kibana.",
+      "id": "dns-checker",
+      "repo": "dns-checker",
+      "title": "DNS Checker",
+      "url": "https://caripson.github.io/dns-checker/",
+      "source": "https://github.com/Caripson/dns-checker",
+      "description": "Look up DNS records with Cloudflare or Google and check IPv4 addresses against SpamCop.",
       "technology": [
-        "Shell"
+        "JavaScript"
       ],
       "topics": [],
-      "updated": "2026-12-15T15:08:28Z",
-      "platform": "Command line",
-      "priority": 60,
-      "background": "#1A211E",
-      "accent": "#A3B960",
-      "theme": "dark",
-      "imageAlt": "Probe locations connected across a dark globe",
+      "createdAt": "2025-06-10T07:47:13Z",
+      "updated": "2026-12-15T15:04:15Z",
+      "platform": "Web",
+      "background": "#DDE9E3",
+      "accent": "#395D51",
+      "theme": "light",
+      "imageScale": 1.07,
+      "imageAlignment": "top",
+      "imageAlt": "DNS Checker with resolver checks and query history",
+      "publishedAt": "2025-06-10T08:48:59Z",
       "image": {
-        "key": "http-monitoring-31cd57220544",
-        "source": "https://caripson.github.io/HTTP-monitoring/img/network-probes.jpg",
-        "kind": "open-graph",
-        "width": 1200,
+        "key": "dns-checker-704d942534af",
+        "source": "https://caripson.github.io/dns-checker/",
+        "kind": "capture",
+        "width": 1280,
         "height": 900,
         "widths": [
           400,
           640,
           960,
-          1200
+          1280
         ],
-        "checked": 1797347510984
+        "checked": 1797347511161
       }
     },
     {
@@ -295,14 +413,15 @@
         "system-administration",
         "tuning"
       ],
+      "createdAt": "2018-02-15T14:37:41Z",
       "updated": "2026-12-15T15:09:13Z",
       "platform": "Linux",
-      "priority": 70,
       "background": "#192720",
       "accent": "#6FB187",
       "theme": "dark",
       "layout": "compact",
       "imageAlt": "An open hard drive with silver platters and green signal traces",
+      "publishedAt": "2025-05-28T12:30:40Z",
       "image": {
         "key": "linux-disk-optimization-e64413f9fe90",
         "source": "https://caripson.github.io/Linux-disk-optimization/assets/disk-hero.jpg",
@@ -319,159 +438,55 @@
       }
     },
     {
-      "id": "papyrai",
-      "repo": "PapyrAI",
-      "title": "PapyrAI",
-      "url": "https://caripson.github.io/PapyrAI/",
-      "source": "https://github.com/Caripson/PapyrAI",
-      "description": "Turn Markdown repositories and web pages into polished PDFs from the command line.",
+      "id": "server-monitor",
+      "repo": "server-monitor",
+      "title": "Server Monitor",
+      "url": "https://caripson.github.io/server-monitor/",
+      "source": "https://github.com/Caripson/server-monitor",
+      "description": "Measure HTTP and ping latency from your own machines and compare results in Grafana.",
       "technology": [
-        "Python"
-      ],
-      "topics": [],
-      "updated": "2026-12-15T15:10:21Z",
-      "platform": "Command line",
-      "priority": 80,
-      "background": "#DCE7F4",
-      "accent": "#385A9D",
-      "imageAlt": "A cobalt-blue report stacked on ivory sheets of paper",
-      "image": {
-        "key": "papyrai-7316899a59c0",
-        "source": "https://caripson.github.io/PapyrAI/assets/paper-to-pdf.jpg",
-        "kind": "open-graph",
-        "width": 1254,
-        "height": 1254,
-        "widths": [
-          400,
-          640,
-          960,
-          1254
-        ],
-        "checked": 1797347511769
-      }
-    },
-    {
-      "id": "proml",
-      "repo": "ProML",
-      "title": "ProML",
-      "url": "https://caripson.github.io/ProML/",
-      "source": "https://github.com/Caripson/ProML",
-      "description": "Define typed inputs, validate model outputs and test prompts in versioned files.",
-      "technology": [
-        "Python"
-      ],
-      "topics": [],
-      "updated": "2026-12-15T15:11:25Z",
-      "platform": "Command line",
-      "priority": 90,
-      "background": "#192B29",
-      "accent": "#75B4A5",
-      "theme": "dark",
-      "imageAlt": "Stacked translucent modules linked by an illuminated signal path",
-      "image": {
-        "key": "proml-c128ae1c5ac9",
-        "source": "https://caripson.github.io/ProML/assets/proml-pipeline.webp",
-        "kind": "open-graph",
-        "width": 1448,
-        "height": 1086,
-        "widths": [
-          400,
-          640,
-          960,
-          1448
-        ],
-        "checked": 1797347512242
-      }
-    },
-    {
-      "id": "macos-speedup-tool",
-      "repo": "macos-speedup-tool",
-      "title": "macos-speedup-tool",
-      "url": "https://caripson.github.io/macos-speedup-tool/",
-      "source": "https://github.com/Caripson/macos-speedup-tool",
-      "description": "Interactive macOS optimization script to disable background services and animations. Supports auto mode, verification, and module-level undo. Built for Intel-based macOS (Big Sur and later).",
-      "technology": [
-        "Shell"
-      ],
-      "topics": [],
-      "updated": "2026-12-15T15:23:22Z",
-      "image": {
-        "key": "macos-speedup-tool-eca40daa1c5f",
-        "source": "https://caripson.github.io/macos-speedup-tool/share.png",
-        "kind": "open-graph",
-        "width": 1200,
-        "height": 630,
-        "widths": [
-          400,
-          640,
-          960,
-          1200
-        ],
-        "checked": 1797348215035
-      }
-    },
-    {
-      "id": "parse-yoast-sitemap",
-      "repo": "parse-yoast-sitemap",
-      "title": "parse-yoast-sitemap",
-      "url": "https://caripson.github.io/parse-yoast-sitemap/",
-      "source": "https://github.com/Caripson/parse-yoast-sitemap",
-      "description": "Parse yoast sitemap.xml with bash to URL list",
-      "technology": [
-        "Python"
-      ],
-      "topics": [],
-      "updated": "2026-12-15T15:24:49Z",
-      "image": {
-        "key": "parse-yoast-sitemap-45c1e5e9ee23",
-        "source": "https://caripson.github.io/parse-yoast-sitemap/preview.png",
-        "kind": "open-graph",
-        "width": 1200,
-        "height": 630,
-        "widths": [
-          400,
-          640,
-          960,
-          1200
-        ],
-        "checked": 1797349300875
-      }
-    },
-    {
-      "id": "visualnerve",
-      "repo": "visualnerve",
-      "title": "visualnerve",
-      "url": "https://caripson.github.io/visualnerve/",
-      "source": "https://github.com/Caripson/visualnerve",
-      "description": "Local-first diagrams, data and code analysis, and deterministic process simulation, with a local API and MCP.",
-      "technology": [
-        "TypeScript"
+        "CSS"
       ],
       "topics": [
-        "code-visualization",
-        "data-visualization",
-        "diagrams",
-        "indexeddb",
-        "local-first",
-        "mcp",
-        "mind-map",
-        "process-simulation",
-        "typescript"
+        "alerts",
+        "bash",
+        "community",
+        "devops",
+        "docker",
+        "grafana",
+        "influxdb",
+        "latency",
+        "metrics",
+        "monitoring",
+        "network",
+        "observability",
+        "open-source",
+        "python",
+        "self-hosted",
+        "server"
       ],
-      "updated": "2026-12-15T15:38:04Z",
+      "createdAt": "2018-10-10T12:44:01Z",
+      "updated": "2026-12-15T15:06:54Z",
+      "platform": "Linux",
+      "background": "#EAE2D9",
+      "accent": "#7D5140",
+      "theme": "light",
+      "imageAlt": "Illuminated server racks inside a data center",
+      "imageSetting": "https://caripson.github.io/server-monitor/assets/one-page/server-racks.webp",
+      "publishedAt": "2018-10-11T09:24:24Z",
       "image": {
-        "key": "visualnerve-d3d4af117a6e",
-        "source": "https://caripson.github.io/visualnerve/desktop-dark.webp",
-        "kind": "open-graph",
-        "width": 1920,
-        "height": 1080,
+        "key": "server-monitor-fd7369c14155",
+        "source": "https://caripson.github.io/server-monitor/assets/one-page/server-racks.webp",
+        "kind": "configured",
+        "width": 1320,
+        "height": 880,
         "widths": [
           400,
           640,
           960,
-          1448
+          1320
         ],
-        "checked": 1797349304319
+        "checked": 1797347512137
       }
     }
   ]
