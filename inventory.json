@@ -82,7 +82,7 @@
       "title": "DNS Checker",
       "url": "https://caripson.github.io/dns-checker/",
       "source": "https://github.com/Caripson/dns-checker",
-      "description": "See which DNS resolvers your browser is using.",
+      "description": "Look up DNS records with Cloudflare or Google and check IPv4 addresses against SpamCop.",
       "technology": [
         "JavaScript"
       ],
@@ -117,32 +117,31 @@
       "title": "SQLumAI",
       "url": "https://caripson.github.io/SQLumAI/",
       "source": "https://github.com/Caripson/SQLumAI",
-      "description": "A SQL Server proxy that captures query snapshots for building data-quality profiles.",
+      "description": "Monitor data quality in dry-run mode and enforce approved rules with an open-source SQL Server proxy.",
       "technology": [
         "Python"
       ],
       "topics": [],
-      "updated": "2025-10-10T19:11:24Z",
+      "updated": "2026-12-15T14:49:44Z",
       "platform": "SQL Server",
       "priority": 30,
-      "background": "#DDDFF2",
-      "accent": "#464E79",
-      "theme": "light",
-      "imageAlignment": "top",
-      "imageAlt": "SQLumAI documentation introducing the SQL Server proxy",
+      "background": "#1D2616",
+      "accent": "#A8C85E",
+      "theme": "dark",
+      "imageAlt": "A graphite database stack intersected by a green data plane",
       "image": {
-        "key": "sqlumai-c0f3f547f3c9",
-        "source": "https://caripson.github.io/SQLumAI/",
-        "kind": "capture",
-        "width": 1280,
-        "height": 900,
+        "key": "sqlumai-313d3c191987",
+        "source": "https://caripson.github.io/SQLumAI/assets/database-hero.webp",
+        "kind": "open-graph",
+        "width": 1440,
+        "height": 960,
         "widths": [
           400,
           640,
           960,
-          1280
+          1440
         ],
-        "checked": 1797334066482
+        "checked": 1797346898077
       }
     },
     {
@@ -151,7 +150,7 @@
       "title": "Podcast Transcription CLI",
       "url": "https://caripson.github.io/Podcast-Transcription-CLI-Tool/",
       "source": "https://github.com/Caripson/Podcast-Transcription-CLI-Tool",
-      "description": "Turn podcast URLs into transcripts with local Whisper or cloud speech recognition.",
+      "description": "Turn podcasts into transcripts, subtitles and e-books with Whisper, AWS Transcribe or Google Cloud Speech-to-Text.",
       "technology": [
         "Python"
       ],
@@ -165,12 +164,11 @@
       "updated": "2026-12-15T12:13:27Z",
       "platform": "Command line",
       "priority": 40,
-      "background": "#EAE0D5",
-      "accent": "#794D31",
+      "background": "#E0E7D7",
+      "accent": "#3D5841",
       "theme": "light",
       "layout": "landscape",
-      "imageAlignment": "top",
-      "imageAlt": "Podcast Transcription CLI documentation with installation details and features",
+      "imageAlt": "A studio microphone beside a green audio waveform",
       "image": {
         "key": "podcast-transcription-cli-tool-1e97c396fcfa",
         "source": "https://caripson.github.io/Podcast-Transcription-CLI-Tool/img/podcast-microphone.webp",
@@ -192,7 +190,7 @@
       "title": "Server Monitor",
       "url": "https://caripson.github.io/server-monitor/",
       "source": "https://github.com/Caripson/server-monitor",
-      "description": "Monitor servers and networks with distributed agents and Grafana dashboards.",
+      "description": "Measure HTTP and ping latency from your own machines and compare results in Grafana.",
       "technology": [
         "Shell"
       ],
@@ -214,28 +212,27 @@
         "self-hosted",
         "server"
       ],
-      "updated": "2025-05-28T12:54:28Z",
+      "updated": "2026-12-15T14:51:22Z",
       "platform": "Linux",
       "priority": 50,
-      "background": "#D8DDDD",
-      "accent": "#53625D",
+      "background": "#EAE2D9",
+      "accent": "#7D5140",
       "theme": "light",
-      "imageAlt": "Server Monitor Grafana dashboard with system metrics plotted over time",
-      "imageAlignment": "top",
-      "imageSetting": "dashboard.png",
+      "imageAlt": "Illuminated server racks inside a data center",
+      "imageSetting": "https://caripson.github.io/server-monitor/assets/one-page/server-racks.webp",
       "image": {
-        "key": "server-monitor-d6f25742d13f",
-        "source": "https://raw.githubusercontent.com/Caripson/server-monitor/master/dashboard.png",
+        "key": "server-monitor-fd7369c14155",
+        "source": "https://caripson.github.io/server-monitor/assets/one-page/server-racks.webp",
         "kind": "configured",
-        "width": 1920,
-        "height": 1486,
+        "width": 1320,
+        "height": 880,
         "widths": [
           400,
           640,
           960,
-          1448
+          1320
         ],
-        "checked": 1797334065390
+        "checked": 1797346892491
       }
     },
     {
@@ -244,33 +241,31 @@
       "title": "HTTP Monitoring",
       "url": "https://caripson.github.io/HTTP-monitoring/",
       "source": "https://github.com/Caripson/HTTP-monitoring",
-      "description": "Probe HTTP services and report on their availability.",
+      "description": "Measure HTTP request timings from multiple probes and visualize the results in Kibana.",
       "technology": [
         "Shell"
       ],
       "topics": [],
-      "updated": "2017-12-13T13:08:14Z",
+      "updated": "2026-12-15T14:49:00Z",
       "platform": "Command line",
       "priority": 60,
-      "background": "#E7E2D9",
-      "accent": "#704E3B",
-      "theme": "light",
-      "imageAlt": "Kibana charts for HTTP service monitoring",
-      "imageTreatment": "matte",
-      "imageSetting": "img/kibana-dashboard.png",
+      "background": "#1A211E",
+      "accent": "#A3B960",
+      "theme": "dark",
+      "imageAlt": "Probe locations connected across a dark globe",
       "image": {
-        "key": "http-monitoring-a853156768c0",
-        "source": "https://raw.githubusercontent.com/Caripson/HTTP-monitoring/master/img/kibana-dashboard.png",
-        "kind": "configured",
-        "width": 1907,
-        "height": 712,
+        "key": "http-monitoring-31cd57220544",
+        "source": "https://caripson.github.io/HTTP-monitoring/img/network-probes.jpg",
+        "kind": "open-graph",
+        "width": 1200,
+        "height": 900,
         "widths": [
           400,
           640,
           960,
-          1448
+          1200
         ],
-        "checked": 1797334050620
+        "checked": 1797346878833
       }
     },
     {
@@ -279,7 +274,7 @@
       "title": "Linux Disk Optimization",
       "url": "https://caripson.github.io/Linux-disk-optimization/",
       "source": "https://github.com/Caripson/Linux-disk-optimization",
-      "description": "Benchmark and tune disk, memory and network performance on Linux.",
+      "description": "Tune disk I/O, memory and networking on Linux and benchmark the results.",
       "technology": [
         "Shell"
       ],
@@ -303,26 +298,24 @@
       "updated": "2026-12-15T14:04:25Z",
       "platform": "Linux",
       "priority": 70,
-      "background": "#DBE5F0",
-      "accent": "#385B78",
-      "theme": "light",
+      "background": "#192720",
+      "accent": "#6FB187",
+      "theme": "dark",
       "layout": "compact",
-      "imageAlt": "IOzone filesystem benchmark chart comparing Linux performance before and after tuning",
-      "imageTreatment": "matte",
-      "imageSetting": "img/Linux-disk-optimization-after-before-1.png",
+      "imageAlt": "An open hard drive with silver platters and green signal traces",
       "image": {
-        "key": "linux-disk-optimization-3dbc0ae89e0d",
-        "source": "https://raw.githubusercontent.com/Caripson/Linux-disk-optimization/master/img/Linux-disk-optimization-after-before-1.png",
-        "kind": "configured",
-        "width": 1815,
-        "height": 952,
+        "key": "linux-disk-optimization-e64413f9fe90",
+        "source": "https://caripson.github.io/Linux-disk-optimization/assets/disk-hero.jpg",
+        "kind": "open-graph",
+        "width": 1152,
+        "height": 1152,
         "widths": [
           400,
           640,
           960,
-          1448
+          1152
         ],
-        "checked": 1797345845746
+        "checked": 1797346884670
       }
     },
     {
@@ -331,12 +324,17 @@
       "title": "PapyrAI",
       "url": "https://caripson.github.io/PapyrAI/",
       "source": "https://github.com/Caripson/PapyrAI",
-      "description": "A minimal, ultra-fast CLI that merges and converts .md files into a single polished PDF — perfect for AI documentation, whitepapers, and NotebookLM.",
+      "description": "Turn Markdown repositories and web pages into polished PDFs from the command line.",
       "technology": [
         "Python"
       ],
       "topics": [],
       "updated": "2026-12-15T12:23:31Z",
+      "platform": "Command line",
+      "priority": 80,
+      "background": "#DCE7F4",
+      "accent": "#385A9D",
+      "imageAlt": "A cobalt-blue report stacked on ivory sheets of paper",
       "image": {
         "key": "papyrai-7316899a59c0",
         "source": "https://caripson.github.io/PapyrAI/assets/paper-to-pdf.jpg",
@@ -358,12 +356,18 @@
       "title": "ProML",
       "url": "https://caripson.github.io/ProML/",
       "source": "https://github.com/Caripson/ProML",
-      "description": "Prompt Markup Language",
+      "description": "Define typed inputs, validate model outputs and test prompts in versioned files.",
       "technology": [
         "Python"
       ],
       "topics": [],
       "updated": "2026-12-15T12:00:53Z",
+      "platform": "Command line",
+      "priority": 90,
+      "background": "#192B29",
+      "accent": "#75B4A5",
+      "theme": "dark",
+      "imageAlt": "Stacked translucent modules linked by an illuminated signal path",
       "image": {
         "key": "proml-c128ae1c5ac9",
         "source": "https://caripson.github.io/ProML/assets/proml-pipeline.webp",
