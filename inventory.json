@@ -409,6 +409,70 @@
         ],
         "checked": 1797348215035
       }
+    },
+    {
+      "id": "parse-yoast-sitemap",
+      "repo": "parse-yoast-sitemap",
+      "title": "parse-yoast-sitemap",
+      "url": "https://caripson.github.io/parse-yoast-sitemap/",
+      "source": "https://github.com/Caripson/parse-yoast-sitemap",
+      "description": "Parse yoast sitemap.xml with bash to URL list",
+      "technology": [
+        "Python"
+      ],
+      "topics": [],
+      "updated": "2026-12-15T15:24:49Z",
+      "image": {
+        "key": "parse-yoast-sitemap-45c1e5e9ee23",
+        "source": "https://caripson.github.io/parse-yoast-sitemap/preview.png",
+        "kind": "open-graph",
+        "width": 1200,
+        "height": 630,
+        "widths": [
+          400,
+          640,
+          960,
+          1200
+        ],
+        "checked": 1797349300875
+      }
+    },
+    {
+      "id": "visualnerve",
+      "repo": "visualnerve",
+      "title": "visualnerve",
+      "url": "https://caripson.github.io/visualnerve/",
+      "source": "https://github.com/Caripson/visualnerve",
+      "description": "Local-first diagrams, data and code analysis, and deterministic process simulation, with a local API and MCP.",
+      "technology": [
+        "TypeScript"
+      ],
+      "topics": [
+        "code-visualization",
+        "data-visualization",
+        "diagrams",
+        "indexeddb",
+        "local-first",
+        "mcp",
+        "mind-map",
+        "process-simulation",
+        "typescript"
+      ],
+      "updated": "2026-12-15T15:38:04Z",
+      "image": {
+        "key": "visualnerve-d3d4af117a6e",
+        "source": "https://caripson.github.io/visualnerve/desktop-dark.webp",
+        "kind": "open-graph",
+        "width": 1920,
+        "height": 1080,
+        "widths": [
+          400,
+          640,
+          960,
+          1448
+        ],
+        "checked": 1797349304319
+      }
     }
   ]
 }
