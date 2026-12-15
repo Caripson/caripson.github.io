@@ -39,7 +39,7 @@ Image discovery checks the configured image, a repository file named `portfolio`
 
 ## GitHub Pages and recovery
 
-The original Pages source was **Deploy from a branch → main → /(root)**. This portfolio uses **Settings → Pages → Build and deployment → Source → GitHub Actions**. The production environment is `github-pages`. The workflow runs on pushes to `main`, daily at 05:27 UTC, and on manual dispatch. For cross-repository API rate limits, an optional repository secret named `PORTFOLIO_READ_TOKEN` can supply read access to public Contents and Pages metadata.
+The original Pages source was **Deploy from a branch → main → /(root)**. This portfolio uses **Settings → Pages → Build and deployment → Source → GitHub Actions**. The production environment is `github-pages`. The workflow runs on pushes to `main`, on Mondays at 05:27 UTC, and on manual dispatch. For cross-repository API rate limits, an optional repository secret named `PORTFOLIO_READ_TOKEN` can supply read access to public Contents and Pages metadata.
 
 The `portfolio-state` branch is the durable record of the last deployed inventory and the optimized images referenced by it. The build job restores it with read access. The deployment job has Pages and OIDC permissions. A separate job updates the state branch after a successful deployment with Contents write permission.
 
