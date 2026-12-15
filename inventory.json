@@ -13,7 +13,7 @@
         "Intel & Apple Silicon"
       ],
       "topics": [],
-      "updated": "2026-12-14T15:02:04Z",
+      "updated": "2026-12-15T15:03:12Z",
       "featured": true,
       "priority": 1,
       "detail": "Listen to Sveriges Radio directly from your Mac. Simple, lightweight and always within reach.",
@@ -37,7 +37,7 @@
           960,
           1448
         ],
-        "checked": 1797334057648
+        "checked": 1797347511626
       },
       "iconFile": "menyradio-icon-ac43ff0bebd4.webp"
     },
@@ -52,7 +52,7 @@
         "TypeScript"
       ],
       "topics": [],
-      "updated": "2026-04-10T11:56:29Z",
+      "updated": "2026-12-15T15:03:35Z",
       "platform": "Web",
       "priority": 10,
       "background": "#232141",
@@ -73,7 +73,7 @@
           960,
           1280
         ],
-        "checked": 1797334053603
+        "checked": 1797347511245
       }
     },
     {
@@ -87,7 +87,7 @@
         "JavaScript"
       ],
       "topics": [],
-      "updated": "2026-12-15T14:28:42Z",
+      "updated": "2026-12-15T15:04:15Z",
       "platform": "Web",
       "priority": 20,
       "background": "#DDE9E3",
@@ -108,7 +108,7 @@
           960,
           1280
         ],
-        "checked": 1797345838698
+        "checked": 1797347511161
       }
     },
     {
@@ -161,7 +161,7 @@
         "transcribe-audio-files",
         "transcription"
       ],
-      "updated": "2026-12-15T12:13:27Z",
+      "updated": "2026-12-15T15:06:47Z",
       "platform": "Command line",
       "priority": 40,
       "background": "#E0E7D7",
@@ -181,7 +181,7 @@
           960,
           1200
         ],
-        "checked": 1797345853079
+        "checked": 1797347512238
       }
     },
     {
@@ -212,7 +212,7 @@
         "self-hosted",
         "server"
       ],
-      "updated": "2026-12-15T14:51:22Z",
+      "updated": "2026-12-15T15:06:54Z",
       "platform": "Linux",
       "priority": 50,
       "background": "#EAE2D9",
@@ -232,7 +232,7 @@
           960,
           1320
         ],
-        "checked": 1797346892491
+        "checked": 1797347512137
       }
     },
     {
@@ -246,7 +246,7 @@
         "Shell"
       ],
       "topics": [],
-      "updated": "2026-12-15T14:49:00Z",
+      "updated": "2026-12-15T15:08:28Z",
       "platform": "Command line",
       "priority": 60,
       "background": "#1A211E",
@@ -265,7 +265,7 @@
           960,
           1200
         ],
-        "checked": 1797346878833
+        "checked": 1797347510984
       }
     },
     {
@@ -276,7 +276,7 @@
       "source": "https://github.com/Caripson/Linux-disk-optimization",
       "description": "Tune disk I/O, memory and networking on Linux and benchmark the results.",
       "technology": [
-        "Shell"
+        "HTML"
       ],
       "topics": [
         "automation",
@@ -295,7 +295,7 @@
         "system-administration",
         "tuning"
       ],
-      "updated": "2026-12-15T14:04:25Z",
+      "updated": "2026-12-15T15:09:13Z",
       "platform": "Linux",
       "priority": 70,
       "background": "#192720",
@@ -315,7 +315,7 @@
           960,
           1152
         ],
-        "checked": 1797346884670
+        "checked": 1797347511755
       }
     },
     {
@@ -329,7 +329,7 @@
         "Python"
       ],
       "topics": [],
-      "updated": "2026-12-15T12:23:31Z",
+      "updated": "2026-12-15T15:10:21Z",
       "platform": "Command line",
       "priority": 80,
       "background": "#DCE7F4",
@@ -347,7 +347,7 @@
           960,
           1254
         ],
-        "checked": 1797345845938
+        "checked": 1797347511769
       }
     },
     {
@@ -361,7 +361,7 @@
         "Python"
       ],
       "topics": [],
-      "updated": "2026-12-15T12:00:53Z",
+      "updated": "2026-12-15T15:11:25Z",
       "platform": "Command line",
       "priority": 90,
       "background": "#192B29",
@@ -380,7 +380,7 @@
           960,
           1448
         ],
-        "checked": 1797345851483
+        "checked": 1797347512242
       }
     }
   ]
