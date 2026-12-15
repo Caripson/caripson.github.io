@@ -87,7 +87,7 @@
         "JavaScript"
       ],
       "topics": [],
-      "updated": "2025-06-10T19:25:42Z",
+      "updated": "2026-12-15T14:28:42Z",
       "platform": "Web",
       "priority": 20,
       "background": "#DDE9E3",
@@ -97,7 +97,7 @@
       "imageAlignment": "top",
       "imageAlt": "DNS Checker with resolver checks and query history",
       "image": {
-        "key": "dns-checker-12f1ead38cee",
+        "key": "dns-checker-704d942534af",
         "source": "https://caripson.github.io/dns-checker/",
         "kind": "capture",
         "width": 1280,
@@ -108,7 +108,7 @@
           960,
           1280
         ],
-        "checked": 1797334051271
+        "checked": 1797345838698
       }
     },
     {
@@ -162,7 +162,7 @@
         "transcribe-audio-files",
         "transcription"
       ],
-      "updated": "2026-02-26T18:48:30Z",
+      "updated": "2026-12-15T12:13:27Z",
       "platform": "Command line",
       "priority": 40,
       "background": "#EAE0D5",
@@ -172,18 +172,18 @@
       "imageAlignment": "top",
       "imageAlt": "Podcast Transcription CLI documentation with installation details and features",
       "image": {
-        "key": "podcast-transcription-cli-tool-35c1b7b5945b",
-        "source": "https://caripson.github.io/Podcast-Transcription-CLI-Tool/",
-        "kind": "capture",
-        "width": 1280,
-        "height": 900,
+        "key": "podcast-transcription-cli-tool-1e97c396fcfa",
+        "source": "https://caripson.github.io/Podcast-Transcription-CLI-Tool/img/podcast-microphone.webp",
+        "kind": "open-graph",
+        "width": 1200,
+        "height": 800,
         "widths": [
           400,
           640,
           960,
-          1280
+          1200
         ],
-        "checked": 1797334060510
+        "checked": 1797345853079
       }
     },
     {
@@ -300,7 +300,7 @@
         "system-administration",
         "tuning"
       ],
-      "updated": "2025-05-28T13:02:52Z",
+      "updated": "2026-12-15T14:04:25Z",
       "platform": "Linux",
       "priority": 70,
       "background": "#DBE5F0",
@@ -322,7 +322,61 @@
           960,
           1448
         ],
-        "checked": 1797334058358
+        "checked": 1797345845746
+      }
+    },
+    {
+      "id": "papyrai",
+      "repo": "PapyrAI",
+      "title": "PapyrAI",
+      "url": "https://caripson.github.io/PapyrAI/",
+      "source": "https://github.com/Caripson/PapyrAI",
+      "description": "A minimal, ultra-fast CLI that merges and converts .md files into a single polished PDF — perfect for AI documentation, whitepapers, and NotebookLM.",
+      "technology": [
+        "Python"
+      ],
+      "topics": [],
+      "updated": "2026-12-15T12:23:31Z",
+      "image": {
+        "key": "papyrai-7316899a59c0",
+        "source": "https://caripson.github.io/PapyrAI/assets/paper-to-pdf.jpg",
+        "kind": "open-graph",
+        "width": 1254,
+        "height": 1254,
+        "widths": [
+          400,
+          640,
+          960,
+          1254
+        ],
+        "checked": 1797345845938
+      }
+    },
+    {
+      "id": "proml",
+      "repo": "ProML",
+      "title": "ProML",
+      "url": "https://caripson.github.io/ProML/",
+      "source": "https://github.com/Caripson/ProML",
+      "description": "Prompt Markup Language",
+      "technology": [
+        "Python"
+      ],
+      "topics": [],
+      "updated": "2026-12-15T12:00:53Z",
+      "image": {
+        "key": "proml-c128ae1c5ac9",
+        "source": "https://caripson.github.io/ProML/assets/proml-pipeline.webp",
+        "kind": "open-graph",
+        "width": 1448,
+        "height": 1086,
+        "widths": [
+          400,
+          640,
+          960,
+          1448
+        ],
+        "checked": 1797345851483
       }
     }
   ]
