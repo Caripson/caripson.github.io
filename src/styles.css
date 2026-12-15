@@ -520,9 +520,23 @@ a:hover svg { transform: translate(2px, -2px); }
 }
 
 .footer-inner {
+  gap: 16px;
   margin-top: clamp(54px, 7.2vw, 106px);
   min-height: 97px;
   border-top: 1px solid var(--line);
+}
+
+.footer-brand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 18px;
+}
+
+.footer-credit {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
 }
 
 .footer-inner .wordmark { font-size: 24px; }

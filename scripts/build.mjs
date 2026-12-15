@@ -5,6 +5,7 @@ import sharp from 'sharp';
 import { art, escape as e, origin, output, owner, readJson, state, uniqueProjects, webUrl } from './common.mjs';
 
 const title = 'Caripson — Independent Software Studio';
+const author = 'Johan Caripson';
 const description = 'Independent software, useful tools and digital experiments from Caripson. Explore Menyradio and more projects for the Mac, the web and the command line.';
 const icon = '<svg aria-hidden="true" viewBox="0 0 16 16" fill="none" width="14" height="14"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const sun = '<svg class="sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" width="20" height="20"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.4"/><path d="M12 2.5v2m0 15v2M2.5 12h2m15 0h2M5.28 5.28 6.7 6.7m10.6 10.6 1.42 1.42M5.28 18.72 6.7 17.3M17.3 6.7l1.42-1.42" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';
@@ -116,6 +117,7 @@ function html(projects) {
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f7f7f4">
   <title>${e(title)}</title>
+  <meta name="author" content="${e(author)}">
   <meta name="description" content="${e(description)}">
   <link rel="canonical" href="${origin}">
   <link rel="icon" href="/brand/mark.svg" type="image/svg+xml">
@@ -173,7 +175,10 @@ function html(projects) {
   </main>
   <footer class="shell">
     <div class="footer-inner">
-      <a class="home" href="/" aria-label="Caripson home">${wordmark}</a>
+      <div class="footer-brand">
+        <a class="home" href="/" aria-label="Caripson home">${wordmark}</a>
+        <p class="footer-credit">Built by ${e(author)}.</p>
+      </div>
       ${link(github, 'GitHub', 'github-link')}
     </div>
   </footer>

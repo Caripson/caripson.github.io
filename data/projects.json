@@ -33,7 +33,7 @@
   },
   "dns-checker": {
     "title": "DNS Checker",
-    "description": "See which DNS resolvers your browser is using.",
+    "description": "Look up DNS records with Cloudflare or Google and check IPv4 addresses against SpamCop.",
     "platform": "Web",
     "priority": 20,
     "background": "#DDE9E3",
@@ -45,62 +45,72 @@
   },
   "SQLumAI": {
     "title": "SQLumAI",
-    "description": "A SQL Server proxy that captures query snapshots for building data-quality profiles.",
+    "description": "Monitor data quality in dry-run mode and enforce approved rules with an open-source SQL Server proxy.",
     "platform": "SQL Server",
     "priority": 30,
-    "background": "#DDDFF2",
-    "accent": "#464E79",
-    "theme": "light",
-    "imageAlignment": "top",
-    "imageAlt": "SQLumAI documentation introducing the SQL Server proxy"
+    "background": "#1D2616",
+    "accent": "#A8C85E",
+    "theme": "dark",
+    "imageAlt": "A graphite database stack intersected by a green data plane"
   },
   "Podcast-Transcription-CLI-Tool": {
     "title": "Podcast Transcription CLI",
-    "description": "Turn podcast URLs into transcripts with local Whisper or cloud speech recognition.",
+    "description": "Turn podcasts into transcripts, subtitles and e-books with Whisper, AWS Transcribe or Google Cloud Speech-to-Text.",
     "platform": "Command line",
     "priority": 40,
-    "background": "#EAE0D5",
-    "accent": "#794D31",
+    "background": "#E0E7D7",
+    "accent": "#3D5841",
     "theme": "light",
     "layout": "landscape",
-    "imageAlignment": "top",
-    "imageAlt": "Podcast Transcription CLI documentation with installation details and features"
+    "imageAlt": "A studio microphone beside a green audio waveform"
   },
   "server-monitor": {
     "title": "Server Monitor",
-    "description": "Monitor servers and networks with distributed agents and Grafana dashboards.",
+    "description": "Measure HTTP and ping latency from your own machines and compare results in Grafana.",
     "platform": "Linux",
     "priority": 50,
-    "background": "#D8DDDD",
-    "accent": "#53625D",
+    "background": "#EAE2D9",
+    "accent": "#7D5140",
     "theme": "light",
-    "image": "dashboard.png",
-    "imageAlt": "Server Monitor Grafana dashboard with system metrics plotted over time",
-    "imageAlignment": "top"
+    "image": "https://caripson.github.io/server-monitor/assets/one-page/server-racks.webp",
+    "imageAlt": "Illuminated server racks inside a data center"
   },
   "HTTP-monitoring": {
     "title": "HTTP Monitoring",
-    "description": "Probe HTTP services and report on their availability.",
+    "description": "Measure HTTP request timings from multiple probes and visualize the results in Kibana.",
     "platform": "Command line",
     "priority": 60,
-    "background": "#E7E2D9",
-    "accent": "#704E3B",
-    "theme": "light",
-    "image": "img/kibana-dashboard.png",
-    "imageAlt": "Kibana charts for HTTP service monitoring",
-    "imageTreatment": "matte"
+    "background": "#1A211E",
+    "accent": "#A3B960",
+    "theme": "dark",
+    "imageAlt": "Probe locations connected across a dark globe"
   },
   "Linux-disk-optimization": {
     "title": "Linux Disk Optimization",
-    "description": "Benchmark and tune disk, memory and network performance on Linux.",
+    "description": "Tune disk I/O, memory and networking on Linux and benchmark the results.",
     "platform": "Linux",
     "priority": 70,
-    "background": "#DBE5F0",
-    "accent": "#385B78",
-    "theme": "light",
+    "background": "#192720",
+    "accent": "#6FB187",
+    "theme": "dark",
     "layout": "compact",
-    "image": "img/Linux-disk-optimization-after-before-1.png",
-    "imageAlt": "IOzone filesystem benchmark chart comparing Linux performance before and after tuning",
-    "imageTreatment": "matte"
+    "imageAlt": "An open hard drive with silver platters and green signal traces"
+  },
+  "PapyrAI": {
+    "description": "Turn Markdown repositories and web pages into polished PDFs from the command line.",
+    "platform": "Command line",
+    "priority": 80,
+    "background": "#DCE7F4",
+    "accent": "#385A9D",
+    "imageAlt": "A cobalt-blue report stacked on ivory sheets of paper"
+  },
+  "ProML": {
+    "description": "Define typed inputs, validate model outputs and test prompts in versioned files.",
+    "platform": "Command line",
+    "priority": 90,
+    "background": "#192B29",
+    "accent": "#75B4A5",
+    "theme": "dark",
+    "imageAlt": "Stacked translucent modules linked by an illuminated signal path"
   }
 }
