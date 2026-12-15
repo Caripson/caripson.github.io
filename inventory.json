@@ -382,6 +382,33 @@
         ],
         "checked": 1797347512242
       }
+    },
+    {
+      "id": "macos-speedup-tool",
+      "repo": "macos-speedup-tool",
+      "title": "macos-speedup-tool",
+      "url": "https://caripson.github.io/macos-speedup-tool/",
+      "source": "https://github.com/Caripson/macos-speedup-tool",
+      "description": "Interactive macOS optimization script to disable background services and animations. Supports auto mode, verification, and module-level undo. Built for Intel-based macOS (Big Sur and later).",
+      "technology": [
+        "Shell"
+      ],
+      "topics": [],
+      "updated": "2026-12-15T15:23:22Z",
+      "image": {
+        "key": "macos-speedup-tool-eca40daa1c5f",
+        "source": "https://caripson.github.io/macos-speedup-tool/share.png",
+        "kind": "open-graph",
+        "width": 1200,
+        "height": 630,
+        "widths": [
+          400,
+          640,
+          960,
+          1200
+        ],
+        "checked": 1797348215035
+      }
     }
   ]
 }
