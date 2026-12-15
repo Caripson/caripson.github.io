@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "menyradio",
+      "repo": "Menyradio",
+      "title": "Menyradio",
+      "url": "https://caripson.github.io/Menyradio/",
+      "source": "https://github.com/Caripson/Menyradio",
+      "description": "Swedish radio, right in your menu bar.",
+      "technology": [
+        "Objective-C",
+        "Intel & Apple Silicon"
+      ],
+      "topics": [],
+      "updated": "2026-12-14T15:02:04Z",
+      "featured": true,
+      "priority": 1,
+      "detail": "Listen to Sveriges Radio directly from your Mac. Simple, lightweight and always within reach.",
+      "imageAlt": "Menyradio’s channel menu open on macOS, showing Sveriges Radio stations P1, P2, P3 and P4",
+      "background": "#101021",
+      "accent": "#C2B1FF",
+      "theme": "dark",
+      "layout": "editorial-feature",
+      "platform": "macOS",
+      "visible": true,
+      "imageSetting": "docs/menyradio.jpg",
+      "image": {
+        "key": "menyradio-7da07b68d5f3",
+        "source": "https://raw.githubusercontent.com/Caripson/Menyradio/main/docs/menyradio.jpg",
+        "kind": "configured",
+        "width": 1448,
+        "height": 1086,
+        "widths": [
+          400,
+          640,
+          960,
+          1448
+        ],
+        "checked": 1797334057648
+      },
+      "iconFile": "menyradio-icon-ac43ff0bebd4.webp"
+    },
+    {
+      "id": "chaostoggle.js",
+      "repo": "ChaosToggle.js",
+      "title": "ChaosToggle.js",
+      "url": "https://caripson.github.io/ChaosToggle.js/",
+      "source": "https://github.com/Caripson/ChaosToggle.js",
+      "description": "Playful visual effects you can add to any web page with one script tag.",
+      "technology": [
+        "TypeScript"
+      ],
+      "topics": [],
+      "updated": "2026-04-10T11:56:29Z",
+      "platform": "Web",
+      "priority": 10,
+      "background": "#232141",
+      "accent": "#C6B3FF",
+      "theme": "dark",
+      "layout": "landscape",
+      "imageAlignment": "top",
+      "imageAlt": "ChaosToggle.js demo page showing its visual-effect controls",
+      "image": {
+        "key": "chaostoggle.js-8bc98ccba2ca",
+        "source": "https://caripson.github.io/ChaosToggle.js/",
+        "kind": "capture",
+        "width": 1280,
+        "height": 900,
+        "widths": [
+          400,
+          640,
+          960,
+          1280
+        ],
+        "checked": 1797334053603
+      }
+    },
+    {
+      "id": "dns-checker",
+      "repo": "dns-checker",
+      "title": "DNS Checker",
+      "url": "https://caripson.github.io/dns-checker/",
+      "source": "https://github.com/Caripson/dns-checker",
+      "description": "See which DNS resolvers your browser is using.",
+      "technology": [
+        "JavaScript"
+      ],
+      "topics": [],
+      "updated": "2025-06-10T19:25:42Z",
+      "platform": "Web",
+      "priority": 20,
+      "background": "#DDE9E3",
+      "accent": "#395D51",
+      "theme": "light",
+      "imageScale": 1.07,
+      "imageAlignment": "top",
+      "imageAlt": "DNS Checker with resolver checks and query history",
+      "image": {
+        "key": "dns-checker-12f1ead38cee",
+        "source": "https://caripson.github.io/dns-checker/",
+        "kind": "capture",
+        "width": 1280,
+        "height": 900,
+        "widths": [
+          400,
+          640,
+          960,
+          1280
+        ],
+        "checked": 1797334051271
+      }
+    },
+    {
+      "id": "sqlumai",
+      "repo": "SQLumAI",
+      "title": "SQLumAI",
+      "url": "https://caripson.github.io/SQLumAI/",
+      "source": "https://github.com/Caripson/SQLumAI",
+      "description": "A SQL Server proxy that captures query snapshots for building data-quality profiles.",
+      "technology": [
+        "Python"
+      ],
+      "topics": [],
+      "updated": "2025-10-10T19:11:24Z",
+      "platform": "SQL Server",
+      "priority": 30,
+      "background": "#DDDFF2",
+      "accent": "#464E79",
+      "theme": "light",
+      "imageAlignment": "top",
+      "imageAlt": "SQLumAI documentation introducing the SQL Server proxy",
+      "image": {
+        "key": "sqlumai-c0f3f547f3c9",
+        "source": "https://caripson.github.io/SQLumAI/",
+        "kind": "capture",
+        "width": 1280,
+        "height": 900,
+        "widths": [
+          400,
+          640,
+          960,
+          1280
+        ],
+        "checked": 1797334066482
+      }
+    },
+    {
+      "id": "podcast-transcription-cli-tool",
+      "repo": "Podcast-Transcription-CLI-Tool",
+      "title": "Podcast Transcription CLI",
+      "url": "https://caripson.github.io/Podcast-Transcription-CLI-Tool/",
+      "source": "https://github.com/Caripson/Podcast-Transcription-CLI-Tool",
+      "description": "Turn podcast URLs into transcripts with local Whisper or cloud speech recognition.",
+      "technology": [
+        "Python"
+      ],
+      "topics": [
+        "audio",
+        "cli-tool",
+        "podcast",
+        "transcribe-audio-files",
+        "transcription"
+      ],
+      "updated": "2026-02-26T18:48:30Z",
+      "platform": "Command line",
+      "priority": 40,
+      "background": "#EAE0D5",
+      "accent": "#794D31",
+      "theme": "light",
+      "layout": "landscape",
+      "imageAlignment": "top",
+      "imageAlt": "Podcast Transcription CLI documentation with installation details and features",
+      "image": {
+        "key": "podcast-transcription-cli-tool-35c1b7b5945b",
+        "source": "https://caripson.github.io/Podcast-Transcription-CLI-Tool/",
+        "kind": "capture",
+        "width": 1280,
+        "height": 900,
+        "widths": [
+          400,
+          640,
+          960,
+          1280
+        ],
+        "checked": 1797334060510
+      }
+    },
+    {
+      "id": "server-monitor",
+      "repo": "server-monitor",
+      "title": "Server Monitor",
+      "url": "https://caripson.github.io/server-monitor/",
+      "source": "https://github.com/Caripson/server-monitor",
+      "description": "Monitor servers and networks with distributed agents and Grafana dashboards.",
+      "technology": [
+        "Shell"
+      ],
+      "topics": [
+        "alerts",
+        "bash",
+        "community",
+        "devops",
+        "docker",
+        "grafana",
+        "influxdb",
+        "latency",
+        "metrics",
+        "monitoring",
+        "network",
+        "observability",
+        "open-source",
+        "python",
+        "self-hosted",
+        "server"
+      ],
+      "updated": "2025-05-28T12:54:28Z",
+      "platform": "Linux",
+      "priority": 50,
+      "background": "#D8DDDD",
+      "accent": "#53625D",
+      "theme": "light",
+      "imageAlt": "Server Monitor Grafana dashboard with system metrics plotted over time",
+      "imageAlignment": "top",
+      "imageSetting": "dashboard.png",
+      "image": {
+        "key": "server-monitor-d6f25742d13f",
+        "source": "https://raw.githubusercontent.com/Caripson/server-monitor/master/dashboard.png",
+        "kind": "configured",
+        "width": 1920,
+        "height": 1486,
+        "widths": [
+          400,
+          640,
+          960,
+          1448
+        ],
+        "checked": 1797334065390
+      }
+    },
+    {
+      "id": "http-monitoring",
+      "repo": "HTTP-monitoring",
+      "title": "HTTP Monitoring",
+      "url": "https://caripson.github.io/HTTP-monitoring/",
+      "source": "https://github.com/Caripson/HTTP-monitoring",
+      "description": "Probe HTTP services and report on their availability.",
+      "technology": [
+        "Shell"
+      ],
+      "topics": [],
+      "updated": "2017-12-13T13:08:14Z",
+      "platform": "Command line",
+      "priority": 60,
+      "background": "#E7E2D9",
+      "accent": "#704E3B",
+      "theme": "light",
+      "imageAlt": "Kibana charts for HTTP service monitoring",
+      "imageTreatment": "matte",
+      "imageSetting": "img/kibana-dashboard.png",
+      "image": {
+        "key": "http-monitoring-a853156768c0",
+        "source": "https://raw.githubusercontent.com/Caripson/HTTP-monitoring/master/img/kibana-dashboard.png",
+        "kind": "configured",
+        "width": 1907,
+        "height": 712,
+        "widths": [
+          400,
+          640,
+          960,
+          1448
+        ],
+        "checked": 1797334050620
+      }
+    },
+    {
+      "id": "linux-disk-optimization",
+      "repo": "Linux-disk-optimization",
+      "title": "Linux Disk Optimization",
+      "url": "https://caripson.github.io/Linux-disk-optimization/",
+      "source": "https://github.com/Caripson/Linux-disk-optimization",
+      "description": "Benchmark and tune disk, memory and network performance on Linux.",
+      "technology": [
+        "Shell"
+      ],
+      "topics": [
+        "automation",
+        "benchmarking",
+        "devops",
+        "disk",
+        "iops",
+        "linux",
+        "memory",
+        "network",
+        "optimization",
+        "performance",
+        "server",
+        "shell-script",
+        "sysctl",
+        "system-administration",
+        "tuning"
+      ],
+      "updated": "2025-05-28T13:02:52Z",
+      "platform": "Linux",
+      "priority": 70,
+      "background": "#DBE5F0",
+      "accent": "#385B78",
+      "theme": "light",
+      "layout": "compact",
+      "imageAlt": "IOzone filesystem benchmark chart comparing Linux performance before and after tuning",
+      "imageTreatment": "matte",
+      "imageSetting": "img/Linux-disk-optimization-after-before-1.png",
+      "image": {
+        "key": "linux-disk-optimization-3dbc0ae89e0d",
+        "source": "https://raw.githubusercontent.com/Caripson/Linux-disk-optimization/master/img/Linux-disk-optimization-after-before-1.png",
+        "kind": "configured",
+        "width": 1815,
+        "height": 952,
+        "widths": [
+          400,
+          640,
+          960,
+          1448
+        ],
+        "checked": 1797334058358
+      }
+    }
+  ]
+}
