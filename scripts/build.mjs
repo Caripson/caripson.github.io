@@ -227,7 +227,7 @@ async function main() {
   await Promise.all([...files].map(file => copyFile(join(state, 'images', file), join(output, 'media', file))));
   await Promise.all([
     writeFile(join(output, 'index.html'), html(uniqueProjects(projects)).replace(/[ \t]+$/gm, '')),
-    writeFile(join(output, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${origin}sitemap.xml\nSitemap: ${origin}ProML/sitemap.xml\nSitemap: ${origin}macos-speedup-tool/sitemap.xml\n`),
+    writeFile(join(output, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${origin}sitemap.xml\nSitemap: ${origin}ProML/sitemap.xml\nSitemap: ${origin}macos-speedup-tool/sitemap.xml\nSitemap: ${origin}EchoPress-OSS/sitemap.xml\n`),
     writeFile(join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${origin}</loc></url></urlset>\n`),
     writeFile(join(output, 'site.webmanifest'), JSON.stringify({
       name: 'Caripson', short_name: 'Caripson', start_url: '/', display: 'standalone', theme_color: '#f7f7f4', background_color: '#f7f7f4',
