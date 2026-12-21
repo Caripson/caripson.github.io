@@ -2,6 +2,44 @@
   "version": 1,
   "projects": [
     {
+      "id": "echopress-oss",
+      "repo": "EchoPress-OSS",
+      "title": "EchoPress",
+      "url": "https://caripson.github.io/EchoPress-OSS/",
+      "source": "https://github.com/Caripson/EchoPress-OSS",
+      "description": "Build static podcast directories from Apple Podcasts charts and RSS feeds with Python and Hugo.",
+      "technology": [
+        "Python"
+      ],
+      "topics": [
+        "github-pages",
+        "hugo",
+        "podcast",
+        "podcast-directory",
+        "podcasts",
+        "python",
+        "rss",
+        "static-site-generator"
+      ],
+      "createdAt": "2026-12-21T11:23:39Z",
+      "updated": "2026-12-21T11:56:01Z",
+      "publishedAt": "2026-12-21T11:51:55Z",
+      "image": {
+        "key": "echopress-oss-e92fa7090b75",
+        "source": "https://caripson.github.io/EchoPress-OSS/images/social.jpg",
+        "kind": "open-graph",
+        "width": 1200,
+        "height": 630,
+        "widths": [
+          400,
+          640,
+          960,
+          1200
+        ],
+        "checked": 1797854567725
+      }
+    },
+    {
       "id": "visualnerve",
       "repo": "visualnerve",
       "title": "visualnerve",
@@ -23,7 +61,7 @@
         "typescript"
       ],
       "createdAt": "2026-10-05T08:48:03Z",
-      "updated": "2026-12-21T00:30:17Z",
+      "updated": "2026-12-21T08:02:47Z",
       "publishedAt": "2026-12-15T15:28:21Z",
       "image": {
         "key": "visualnerve-d3d4af117a6e",
@@ -37,7 +75,7 @@
           960,
           1448
         ],
-        "checked": 1797831148407
+        "checked": 1797854573386
       }
     },
     {
