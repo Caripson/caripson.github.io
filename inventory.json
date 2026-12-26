@@ -18,10 +18,10 @@
         "tls"
       ],
       "createdAt": "2026-12-26T18:22:32Z",
-      "updated": "2026-12-26T21:08:18Z",
+      "updated": "2026-12-26T21:24:58Z",
       "publishedAt": "2026-12-26T20:47:45Z",
       "image": {
-        "key": "qready-6b70cc514544",
+        "key": "qready-d484da634dc3",
         "source": "https://caripson.github.io/QReady/",
         "kind": "capture",
         "width": 1280,
@@ -32,7 +32,7 @@
           960,
           1280
         ],
-        "checked": 1798319649019
+        "checked": 1798320863957
       }
     },
     {
@@ -58,7 +58,7 @@
         "static-site-generator"
       ],
       "createdAt": "2026-12-21T11:23:39Z",
-      "updated": "2026-12-26T20:56:01Z",
+      "updated": "2026-12-26T21:17:19Z",
       "publishedAt": "2026-12-21T11:51:55Z",
       "image": {
         "key": "echopress-oss-e92fa7090b75",
@@ -72,7 +72,7 @@
           960,
           1200
         ],
-        "checked": 1798319647085
+        "checked": 1798320862424
       }
     },
     {
