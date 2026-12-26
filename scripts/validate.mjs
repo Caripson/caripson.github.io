@@ -81,6 +81,29 @@ try {
   assert.deepEqual(await context.cookies(), []);
   assert.deepEqual(errors, []);
 
+  const fallback = await browser.newPage();
+  await fallback.addInitScript(() => {
+    delete HTMLElement.prototype.showPopover;
+    delete HTMLElement.prototype.hidePopover;
+  });
+  await fallback.goto(server.url);
+  const themeToggle = fallback.locator('.theme-toggle');
+  const themeSettings = fallback.locator('#theme-settings');
+  await themeToggle.click();
+  assert(await themeSettings.isVisible());
+  await fallback.keyboard.press('Escape');
+  assert.equal(await themeSettings.isVisible(), false);
+  assert(await themeToggle.evaluate(button => button === document.activeElement));
+  assert.deepEqual(await fallback.evaluate(() => Object.keys(localStorage)), []);
+  await fallback.locator('.storage-settings').click();
+  await fallback.getByRole('button', { name: 'Save theme' }).click();
+  assert.equal(await fallback.evaluate(() => localStorage.getItem('caripson-theme')), 'dark');
+  await fallback.reload();
+  await fallback.locator('.storage-settings').click();
+  await fallback.getByRole('button', { name: "Don't save" }).click();
+  assert.deepEqual(await fallback.evaluate(() => Object.keys(localStorage)), ['caripson-theme-consent']);
+  await fallback.close();
+
   const offline = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 375, height: 812 } });
   await offline.goto(server.url);
   assert.equal(await offline.locator('article.project').count(), cards);

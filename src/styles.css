@@ -166,7 +166,9 @@ a:hover svg { transform: translate(2px, -2px); }
   position: fixed;
   inset: 78px max(var(--gutter), (100vw - 1440px) / 2) auto auto;
   width: min(358px, calc(100vw - 2 * var(--gutter)));
+  max-height: calc(100vh - 94px);
   max-height: calc(100dvh - 94px);
+  overflow: auto;
   margin: 0;
   padding: 21px;
   border: 1px solid var(--line);
@@ -175,7 +177,6 @@ a:hover svg { transform: translate(2px, -2px); }
   color: var(--ink);
   box-shadow: 0 12px 40px rgb(0 0 0 / 14%);
 }
-@supports not selector(:popover-open) { .theme-settings { display: none; } }
 .theme-settings h2 { margin: 0 30px 0 0; font-size: 19px; line-height: 1.25; letter-spacing: -.035em; }
 .theme-settings p { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
 .theme-settings button, .storage-settings { background: none; border: 0; padding: 0; cursor: pointer; }

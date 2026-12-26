@@ -140,10 +140,10 @@ function html(projects) {
   <meta name="twitter:description" content="${e(description)}">
   <meta name="twitter:image" content="${origin}social.jpg">
   <meta name="twitter:image:alt" content="Caripson. Built out of curiosity.">
-  <link rel="stylesheet" href="/styles.css?v=2">
+  <link rel="stylesheet" href="/styles.css?v=3">
   <script src="/cookieconsent-core.js" defer></script>
   <script src="/storage-choice.js" data-item="caripson-theme" defer></script>
-  <script src="/site.js?v=2" defer></script>
+  <script src="/site.js?v=3" defer></script>
   <script type="application/ld+json">${structured(projects)}</script>
 </head>
 <body>
@@ -157,7 +157,7 @@ function html(projects) {
         <button type="button" class="theme-toggle" aria-label="Switch color theme" hidden>${sun}${moon}</button>
       </nav>
     </div>
-    <div class="theme-settings" id="theme-settings" role="dialog" aria-labelledby="theme-heading" popover>
+    <div class="theme-settings" id="theme-settings" role="dialog" aria-labelledby="theme-heading" popover hidden>
       <div data-storage-choice hidden>
         <h2 id="theme-heading">Remember this theme?</h2>
         <button type="button" class="close-settings" popovertarget="theme-settings" popovertargetaction="hide" aria-label="Close settings">×</button>
