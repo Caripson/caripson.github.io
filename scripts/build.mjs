@@ -121,7 +121,8 @@ function html(projects) {
   <meta name="author" content="${e(author)}">
   <meta name="description" content="${e(description)}">
   <link rel="canonical" href="${origin}">
-  <link rel="icon" href="/brand/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" type="image/x-icon">
+  <link rel="icon" href="/brand/mark.svg" sizes="any" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/brand/touch.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
@@ -226,6 +227,28 @@ async function social() {
   }
 }
 
+// Chrome also requests /favicon.ico for project pages on this origin.
+async function favicon() {
+  const sizes = [16, 32, 48];
+  const images = await Promise.all(sizes.map(size =>
+    sharp('src/brand/mark.svg', { density: 288 }).resize(size, size).ensureAlpha().png().toBuffer()));
+  // ICO directory followed by one transparent PNG for each resolution.
+  const directory = Buffer.alloc(6 + 16 * images.length);
+  directory.writeUInt16LE(1, 2);
+  directory.writeUInt16LE(images.length, 4);
+  let offset = directory.length;
+  for (const [i, image] of images.entries()) {
+    const entry = 6 + 16 * i;
+    directory[entry] = directory[entry + 1] = sizes[i];
+    directory.writeUInt16LE(1, entry + 4);
+    directory.writeUInt16LE(32, entry + 6);
+    directory.writeUInt32LE(image.length, entry + 8);
+    directory.writeUInt32LE(offset, entry + 12);
+    offset += image.length;
+  }
+  await writeFile(join(output, 'favicon.ico'), Buffer.concat([directory, ...images]));
+}
+
 async function main() {
   const { projects } = await readJson(join(state, 'inventory.json'));
   if (!projects.length || projects.some(project => !project.image?.widths?.length || !webUrl(project.url) || !webUrl(project.source))) {
@@ -257,6 +280,7 @@ async function main() {
         .extend({ top: Math.ceil(size * .18), bottom: Math.floor(size * .18),
           left: Math.ceil(size * .18), right: Math.floor(size * .18), background: '#f7f7f4' })
         .resize(size, size).png().toFile(join(output, 'brand', name + '.png'))),
+    favicon(),
     social()
   ]);
   console.log(`Generated ${projects.length} projects in ${output}`);

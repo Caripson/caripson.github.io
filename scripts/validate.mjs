@@ -25,6 +25,13 @@ try {
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.goto(server.url);
+  const icons = await page.locator('link[rel="icon"]').evaluateAll(links => Promise.all(links.map(async link => {
+    const image = new Image();
+    image.src = link.href;
+    await image.decode();
+    return new URL(link.href).pathname;
+  })));
+  assert.deepEqual(icons, ['/favicon.ico', '/brand/mark.svg']);
   const links = await page.evaluate(() => [...new Set([...document.querySelectorAll('a[href],link[href],img[src]')]
     .map(element => element.getAttribute('href') || element.getAttribute('src'))
     .concat([...document.querySelectorAll('[srcset]')].flatMap(element =>
