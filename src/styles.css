@@ -162,6 +162,42 @@ a:hover svg { transform: translate(2px, -2px); }
 
 .theme-toggle:hover { background-color: var(--nav-hover); }
 .theme-toggle:active { transform: scale(.94); }
+.theme-settings {
+  position: fixed;
+  inset: 78px max(var(--gutter), (100vw - 1440px) / 2) auto auto;
+  width: min(358px, calc(100vw - 2 * var(--gutter)));
+  max-height: calc(100dvh - 94px);
+  margin: 0;
+  padding: 21px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 12px 40px rgb(0 0 0 / 14%);
+}
+@supports not selector(:popover-open) { .theme-settings { display: none; } }
+.theme-settings h2 { margin: 0 30px 0 0; font-size: 19px; line-height: 1.25; letter-spacing: -.035em; }
+.theme-settings p { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
+.theme-settings button, .storage-settings { background: none; border: 0; padding: 0; cursor: pointer; }
+.theme-settings .close-settings {
+  position: absolute;
+  top: 10px;
+  right: 8px;
+  width: 44px;
+  height: 44px;
+  font-size: 23px;
+}
+.storage-buttons { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 18px; }
+.storage-buttons button {
+  min-height: 44px;
+  padding: 4px;
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 560;
+}
+.storage-buttons button:hover, .close-settings:hover { background: var(--nav-hover); }
+.storage-buttons button[aria-pressed='true'] { background: var(--ink); color: var(--surface); }
 .theme-toggle .sun, [data-theme='dark'] .theme-toggle .moon { display: none; }
 [data-theme='dark'] .theme-toggle .sun { display: block; }
 @media (prefers-color-scheme: dark) {
@@ -520,6 +556,8 @@ a:hover svg { transform: translate(2px, -2px); }
 }
 
 .footer-inner {
+  flex-wrap: wrap;
+  padding-block: 16px;
   gap: 16px;
   margin-top: clamp(54px, 7.2vw, 106px);
   min-height: 97px;
@@ -541,6 +579,13 @@ a:hover svg { transform: translate(2px, -2px); }
 
 .footer-inner .wordmark { font-size: 24px; }
 .footer-inner .github-link { color: var(--muted); }
+.storage-settings { margin-left: auto; min-height: 44px; color: var(--muted); font-size: 14px; font-weight: 530; }
+.storage-settings:hover { text-decoration: underline; text-underline-offset: .27em; }
+@media (max-width: 580px) {
+  .footer-brand { width: 100%; }
+  .storage-settings { margin-left: 0; }
+  .footer-inner { row-gap: 0; }
+}
 
 @media (max-width: 1020px) {
   .featured { grid-template-columns: minmax(0, 4.8fr) minmax(0, 7.2fr); }

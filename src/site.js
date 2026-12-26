@@ -2,6 +2,10 @@ const root = document.documentElement;
 const toggle = document.querySelector('.theme-toggle');
 const preference = matchMedia('(prefers-color-scheme: dark)');
 const themeColor = document.querySelector('meta[name="theme-color"]');
+const themeStorage = window.pageStorage;
+const settings = document.querySelector('#theme-settings');
+const savedTheme = themeStorage?.read();
+if (savedTheme === 'dark' || savedTheme === 'light') root.dataset.theme = savedTheme;
 
 function activeTheme() {
   return root.dataset.theme || (preference.matches ? 'dark' : 'light');
@@ -18,13 +22,18 @@ updateTheme();
 requestAnimationFrame(() => root.classList.add('theme-ready'));
 toggle.addEventListener('click', () => {
   root.dataset.theme = activeTheme() === 'dark' ? 'light' : 'dark';
-  try {
-    localStorage.setItem('caripson-theme', root.dataset.theme);
-  } catch {
-    // The theme still works when storage is disabled.
-  }
   updateTheme();
+  if (themeStorage?.allowed) themeStorage.write(activeTheme());
+  else if (themeStorage?.choice === null) settings.showPopover?.();
 });
+if (themeStorage && settings.showPopover) {
+  document.querySelector('.storage-settings').hidden = false;
+  window.addEventListener('storagechoice', ({ detail }) => {
+    if (!detail.userAction) return;
+    if (detail.choice) themeStorage.write(activeTheme());
+    if (settings.querySelector('[data-storage-error]').hidden) settings.hidePopover();
+  });
+}
 preference.addEventListener('change', updateTheme);
 
 const header = document.querySelector('.site-header');

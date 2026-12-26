@@ -65,8 +65,20 @@ try {
 
   await page.getByRole('button', { name: 'Switch to light mode' }).click();
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
+  assert.deepEqual(await page.evaluate(() => Object.keys(localStorage)), []);
+  await page.getByRole('button', { name: "Don't save" }).click();
+  await page.reload();
+  assert.equal(await page.locator('html').getAttribute('data-theme'), null);
+  await page.getByRole('button', { name: 'Switch to light mode' }).click();
+  assert.equal(await page.locator('#theme-settings').isVisible(), false);
+  await page.getByRole('button', { name: 'Storage settings' }).click();
+  await page.getByRole('button', { name: 'Save theme' }).click();
   await page.reload();
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
+  await page.getByRole('button', { name: 'Storage settings' }).click();
+  await page.getByRole('button', { name: "Don't save" }).click();
+  assert.deepEqual(await page.evaluate(() => Object.keys(localStorage)), ['caripson-theme-consent']);
+  assert.deepEqual(await context.cookies(), []);
   assert.deepEqual(errors, []);
 
   const offline = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 375, height: 812 } });

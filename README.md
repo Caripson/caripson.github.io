@@ -17,6 +17,12 @@ npm run serve
 
 Open [the local preview](http://127.0.0.1:4173/). Run `npm run build` to rebuild from the local inventory without public network access. Run `npm run discover -- --refresh` to recheck cached image sources immediately. Public discovery works anonymously. If GitHub rate-limits a run, set `GH_TOKEN` to a token with read access to public repository metadata and Pages.
 
+## Theme and browser storage
+
+The portfolio follows the device theme by default. Switching themes always works for the open page. Choose **Save theme** to keep the selection in this browser, or **Don't save** to remove a saved theme. Reopen the choice with **Storage settings** in the footer.
+
+The build serves [CookieConsent Core](https://github.com/orestbida/cookieconsent) and its MIT license locally. The opt-in decision is kept in `caripson-theme-consent` in local storage for 180 days. Only an active opt-in allows reading or writing `caripson-theme`. The two keys are specific to the portfolio. No HTTP cookie is needed.
+
 ## Curate a project
 
 Publishing GitHub Pages for a public repository owned by Caripson makes it eligible for the next discovery run. The generator follows GitHub API pagination, reads Pages settings, validates the final public URL and keeps a single entry per published site. It uses the official Pages URL and custom domain, with the standard Pages path as a validated fallback. Repository homepage fields are optional. The first successful `github-pages` deployment supplies each project’s launch date. If GitHub retains only an inactive status for that deployment, the deployment’s creation date is used. When deployment history is unavailable, the repository creation date is used. Known launch dates are kept in the deployed inventory.

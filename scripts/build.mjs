@@ -140,9 +140,10 @@ function html(projects) {
   <meta name="twitter:description" content="${e(description)}">
   <meta name="twitter:image" content="${origin}social.jpg">
   <meta name="twitter:image:alt" content="Caripson. Built out of curiosity.">
-  <script>try{const theme=localStorage.getItem('caripson-theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme}catch{}</script>
-  <link rel="stylesheet" href="/styles.css">
-  <script src="/site.js" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=2">
+  <script src="/cookieconsent-core.js" defer></script>
+  <script src="/storage-choice.js" data-item="caripson-theme" defer></script>
+  <script src="/site.js?v=2" defer></script>
   <script type="application/ld+json">${structured(projects)}</script>
 </head>
 <body>
@@ -155,6 +156,18 @@ function html(projects) {
         ${link(github, 'GitHub', 'github-link')}
         <button type="button" class="theme-toggle" aria-label="Switch color theme" hidden>${sun}${moon}</button>
       </nav>
+    </div>
+    <div class="theme-settings" id="theme-settings" role="dialog" aria-labelledby="theme-heading" popover>
+      <div data-storage-choice hidden>
+        <h2 id="theme-heading">Remember this theme?</h2>
+        <button type="button" class="close-settings" popovertarget="theme-settings" popovertargetaction="hide" aria-label="Close settings">×</button>
+        <p id="theme-info">Save your theme in this browser for future visits. We remember either choice for 180 days. You can change it under Storage settings in the footer.</p>
+        <div class="storage-buttons" role="group" aria-labelledby="theme-heading" aria-describedby="theme-info">
+          <button type="button" data-allow="no">Don't save</button>
+          <button type="button" data-allow="yes">Save theme</button>
+        </div>
+        <p data-storage-error role="status" hidden>Storage is unavailable. You can still switch themes for this visit.</p>
+      </div>
     </div>
   </header>
   <main class="shell" id="main">
@@ -180,6 +193,7 @@ function html(projects) {
         <a class="home" href="/" aria-label="Caripson home">${wordmark}</a>
         <p class="footer-credit">Built by ${e(author)}.</p>
       </div>
+      <button type="button" class="storage-settings" popovertarget="theme-settings" hidden>Storage settings</button>
       ${link(github, 'GitHub', 'github-link')}
     </div>
   </footer>
@@ -219,7 +233,10 @@ async function main() {
   }
   await rm(output, { recursive: true, force: true });
   await mkdir(join(output, 'media'), { recursive: true });
-  await Promise.all(['fonts', 'brand', 'styles.css', 'site.js'].map(file => cp(join('src', file), join(output, file), { recursive: true })));
+  await Promise.all(['fonts', 'brand', 'styles.css', 'site.js', 'storage-choice.js'].map(file => cp(join('src', file), join(output, file), { recursive: true })));
+  const consent = 'node_modules/vanilla-cookieconsent';
+  await copyFile(join(consent, 'dist/core/cookieconsent-core.umd.js'), join(output, 'cookieconsent-core.js'));
+  await copyFile(join(consent, 'LICENSE'), join(output, 'cookieconsent-LICENSE.txt'));
   const files = new Set(projects.flatMap(({ image, iconFile }) => [
     ...image.widths.flatMap(width => ['avif', 'webp'].map(format => `${image.key}-${width}.${format}`)),
     ...[iconFile].filter(Boolean)
