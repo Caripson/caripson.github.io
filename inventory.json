@@ -2,27 +2,63 @@
   "version": 1,
   "projects": [
     {
+      "id": "qready",
+      "repo": "QReady",
+      "title": "QReady",
+      "url": "https://caripson.github.io/QReady/",
+      "source": "https://github.com/Caripson/QReady",
+      "description": "Quantum readiness guides, self-assessments and local tools in Swedish and English. Created by Johan Caripson.",
+      "technology": [
+        "TypeScript"
+      ],
+      "topics": [
+        "cryptography-inventory",
+        "dkim",
+        "post-quantum-cryptography",
+        "tls"
+      ],
+      "createdAt": "2026-12-26T18:22:32Z",
+      "updated": "2026-12-26T20:42:18Z",
+      "publishedAt": "2026-12-26T20:47:45Z",
+      "image": {
+        "key": "qready-6b70cc514544",
+        "source": "https://caripson.github.io/QReady/",
+        "kind": "capture",
+        "width": 1280,
+        "height": 900,
+        "widths": [
+          400,
+          640,
+          960,
+          1280
+        ],
+        "checked": 1798318500430
+      }
+    },
+    {
       "id": "echopress-oss",
       "repo": "EchoPress-OSS",
       "title": "EchoPress",
       "url": "https://caripson.github.io/EchoPress-OSS/",
       "source": "https://github.com/Caripson/EchoPress-OSS",
-      "description": "Build static podcast directories from Apple Podcasts charts and RSS feeds with Python and Hugo.",
+      "description": "Build podcast sites in five languages with Python and Hugo. Share one local RSS archive, create your own themes and try the Podrin player. Built by Johan Caripson.",
       "technology": [
         "Python"
       ],
       "topics": [
         "github-pages",
         "hugo",
+        "multilingual",
         "podcast",
         "podcast-directory",
+        "podcast-player",
         "podcasts",
         "python",
         "rss",
         "static-site-generator"
       ],
       "createdAt": "2026-12-21T11:23:39Z",
-      "updated": "2026-12-21T11:56:01Z",
+      "updated": "2026-12-21T13:32:02Z",
       "publishedAt": "2026-12-21T11:51:55Z",
       "image": {
         "key": "echopress-oss-e92fa7090b75",
@@ -36,7 +72,7 @@
           960,
           1200
         ],
-        "checked": 1797854567725
+        "checked": 1798318492878
       }
     },
     {
@@ -61,7 +97,7 @@
         "typescript"
       ],
       "createdAt": "2026-10-05T08:48:03Z",
-      "updated": "2026-12-21T08:02:47Z",
+      "updated": "2026-12-26T17:31:42Z",
       "publishedAt": "2026-12-15T15:28:21Z",
       "image": {
         "key": "visualnerve-d3d4af117a6e",
@@ -75,7 +111,7 @@
           960,
           1448
         ],
-        "checked": 1797854573386
+        "checked": 1798318502288
       }
     },
     {
@@ -104,7 +140,7 @@
           960,
           1200
         ],
-        "checked": 1797349300875
+        "checked": 1798318499674
       }
     },
     {
@@ -133,7 +169,7 @@
           960,
           1200
         ],
-        "checked": 1797348215035
+        "checked": 1798318499262
       }
     },
     {
@@ -167,7 +203,7 @@
           960,
           1200
         ],
-        "checked": 1797347510984
+        "checked": 1798318499219
       }
     },
     {
@@ -200,7 +236,7 @@
           960,
           1254
         ],
-        "checked": 1797347511769
+        "checked": 1798318499757
       }
     },
     {
@@ -215,7 +251,7 @@
       ],
       "topics": [],
       "createdAt": "2025-10-02T11:34:22Z",
-      "updated": "2026-12-15T15:11:25Z",
+      "updated": "2026-12-26T20:40:14Z",
       "platform": "Command line",
       "background": "#192B29",
       "accent": "#75B4A5",
@@ -234,7 +270,7 @@
           960,
           1448
         ],
-        "checked": 1797347512242
+        "checked": 1798318500819
       }
     },
     {
@@ -273,7 +309,7 @@
           960,
           1448
         ],
-        "checked": 1797347511626
+        "checked": 1798318499549
       },
       "iconFile": "menyradio-icon-ac43ff0bebd4.webp"
     },
@@ -310,7 +346,7 @@
           960,
           1280
         ],
-        "checked": 1797347511245
+        "checked": 1798318494560
       }
     },
     {
@@ -331,7 +367,7 @@
         "transcription"
       ],
       "createdAt": "2025-08-07T06:56:39Z",
-      "updated": "2026-12-15T15:06:47Z",
+      "updated": "2026-12-26T20:40:20Z",
       "platform": "Command line",
       "background": "#E0E7D7",
       "accent": "#3D5841",
@@ -351,7 +387,7 @@
           960,
           1200
         ],
-        "checked": 1797347512238
+        "checked": 1798318500292
       }
     },
     {
@@ -366,7 +402,7 @@
       ],
       "topics": [],
       "createdAt": "2025-08-21T06:43:41Z",
-      "updated": "2026-12-15T14:49:44Z",
+      "updated": "2026-12-26T20:40:17Z",
       "platform": "SQL Server",
       "background": "#1D2616",
       "accent": "#A8C85E",
@@ -385,7 +421,7 @@
           960,
           1440
         ],
-        "checked": 1797346898077
+        "checked": 1798318502102
       }
     },
     {
@@ -400,7 +436,7 @@
       ],
       "topics": [],
       "createdAt": "2025-06-10T07:47:13Z",
-      "updated": "2026-12-15T15:04:15Z",
+      "updated": "2026-12-26T20:45:47Z",
       "platform": "Web",
       "background": "#DDE9E3",
       "accent": "#395D51",
@@ -410,7 +446,7 @@
       "imageAlt": "DNS Checker with resolver checks and query history",
       "publishedAt": "2025-06-10T08:48:59Z",
       "image": {
-        "key": "dns-checker-704d942534af",
+        "key": "dns-checker-39be5e8bf026",
         "source": "https://caripson.github.io/dns-checker/",
         "kind": "capture",
         "width": 1280,
@@ -421,7 +457,7 @@
           960,
           1280
         ],
-        "checked": 1797347511161
+        "checked": 1798318493235
       }
     },
     {
@@ -472,7 +508,7 @@
           960,
           1152
         ],
-        "checked": 1797347511755
+        "checked": 1798318499252
       }
     },
     {
@@ -524,7 +560,7 @@
           960,
           1320
         ],
-        "checked": 1797347512137
+        "checked": 1798318501767
       }
     }
   ]
