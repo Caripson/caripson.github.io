@@ -2,27 +2,22 @@
   "version": 1,
   "projects": [
     {
-      "id": "qready",
-      "repo": "QReady",
-      "title": "QReady",
-      "url": "https://caripson.github.io/QReady/",
-      "source": "https://github.com/Caripson/QReady",
-      "description": "Quantum readiness guides, self-assessments and local tools in Swedish and English. Created by Johan Caripson.",
+      "id": "nextgen-putt",
+      "repo": "NEXTGEN-PUTT",
+      "title": "NEXTGEN-PUTT",
+      "url": "https://caripson.github.io/NEXTGEN-PUTT/",
+      "source": "https://github.com/Caripson/NEXTGEN-PUTT",
+      "description": "NEXTGEN PUTT · Mini Golf World Tour — Build a hole. Challenge your friends. A 3D mini golf game and Course Studio for the browser.",
       "technology": [
         "TypeScript"
       ],
-      "topics": [
-        "cryptography-inventory",
-        "dkim",
-        "post-quantum-cryptography",
-        "tls"
-      ],
-      "createdAt": "2026-12-26T18:22:32Z",
-      "updated": "2026-12-26T21:24:58Z",
-      "publishedAt": "2026-12-26T20:47:45Z",
+      "topics": [],
+      "createdAt": "2026-12-27T10:48:53Z",
+      "updated": "2026-12-28T05:18:17Z",
+      "publishedAt": "2026-12-27T12:39:01Z",
       "image": {
-        "key": "qready-d484da634dc3",
-        "source": "https://caripson.github.io/QReady/",
+        "key": "nextgen-putt-25abc2e0941f",
+        "source": "https://caripson.github.io/NEXTGEN-PUTT/",
         "kind": "capture",
         "width": 1280,
         "height": 900,
@@ -32,7 +27,45 @@
           960,
           1280
         ],
-        "checked": 1798320863957
+        "checked": 1798435951928
+      }
+    },
+    {
+      "id": "qready",
+      "repo": "QReady",
+      "title": "QReady",
+      "url": "https://caripson.github.io/QReady/",
+      "source": "https://github.com/Caripson/QReady",
+      "description": "Test TLS and post-quantum key exchange, inspect certificates and DKIM, and plan a migration. Guides and local tools in English and Swedish. Created by Johan Caripson.",
+      "technology": [
+        "TypeScript"
+      ],
+      "topics": [
+        "cryptography-inventory",
+        "cyclonedx",
+        "dkim",
+        "ml-kem",
+        "post-quantum-cryptography",
+        "quantum-readiness",
+        "tls",
+        "tls13"
+      ],
+      "createdAt": "2026-12-26T18:22:32Z",
+      "updated": "2026-12-27T01:21:33Z",
+      "publishedAt": "2026-12-26T20:47:45Z",
+      "image": {
+        "key": "qready-19453ffc055c",
+        "source": "https://caripson.github.io/QReady/assets/share-sv.png",
+        "kind": "open-graph",
+        "width": 1200,
+        "height": 630,
+        "widths": [
+          400,
+          640,
+          960,
+          1200
+        ],
+        "checked": 1798435956549
       }
     },
     {
@@ -218,7 +251,7 @@
       ],
       "topics": [],
       "createdAt": "2025-10-15T09:28:01Z",
-      "updated": "2026-12-15T15:10:21Z",
+      "updated": "2026-12-26T21:34:38Z",
       "platform": "Command line",
       "background": "#DCE7F4",
       "accent": "#385A9D",
@@ -236,7 +269,7 @@
           960,
           1254
         ],
-        "checked": 1798318499757
+        "checked": 1798435951570
       }
     },
     {
@@ -251,7 +284,7 @@
       ],
       "topics": [],
       "createdAt": "2025-10-02T11:34:22Z",
-      "updated": "2026-12-26T20:40:14Z",
+      "updated": "2026-12-26T21:34:38Z",
       "platform": "Command line",
       "background": "#192B29",
       "accent": "#75B4A5",
@@ -270,7 +303,7 @@
           960,
           1448
         ],
-        "checked": 1798318500819
+        "checked": 1798435955668
       }
     },
     {
@@ -436,7 +469,7 @@
       ],
       "topics": [],
       "createdAt": "2025-06-10T07:47:13Z",
-      "updated": "2026-12-26T20:45:47Z",
+      "updated": "2026-12-26T21:34:38Z",
       "platform": "Web",
       "background": "#DDE9E3",
       "accent": "#395D51",
@@ -457,7 +490,7 @@
           960,
           1280
         ],
-        "checked": 1798318493235
+        "checked": 1798435949930
       }
     },
     {
@@ -488,7 +521,7 @@
         "tuning"
       ],
       "createdAt": "2018-02-15T14:37:41Z",
-      "updated": "2026-12-15T15:09:13Z",
+      "updated": "2026-12-26T21:34:38Z",
       "platform": "Linux",
       "background": "#192720",
       "accent": "#6FB187",
@@ -508,7 +541,7 @@
           960,
           1152
         ],
-        "checked": 1798318499252
+        "checked": 1798435950697
       }
     },
     {
