@@ -2,32 +2,79 @@
   "version": 1,
   "projects": [
     {
-      "id": "nextgen-putt",
-      "repo": "NEXTGEN-PUTT",
-      "title": "NEXTGEN-PUTT",
-      "url": "https://caripson.github.io/NEXTGEN-PUTT/",
-      "source": "https://github.com/Caripson/NEXTGEN-PUTT",
-      "description": "NEXTGEN PUTT · Mini Golf World Tour — Build a hole. Challenge your friends. A 3D mini golf game and Course Studio for the browser.",
+      "id": "nocloop",
+      "repo": "NocLoop",
+      "title": "NocLoop",
+      "url": "https://caripson.github.io/NocLoop/",
+      "source": "https://github.com/Caripson/NocLoop",
+      "description": "Open-source UptimeRobot dashboard for TVs and shared displays. Rotate through response time charts and focus on active incidents.",
       "technology": [
         "TypeScript"
       ],
-      "topics": [],
-      "createdAt": "2026-12-27T10:48:53Z",
-      "updated": "2026-12-28T05:18:17Z",
-      "publishedAt": "2026-12-27T12:39:01Z",
+      "topics": [
+        "dashboard",
+        "github-pages",
+        "incident-management",
+        "local-first",
+        "typescript",
+        "uptime-monitoring",
+        "uptimerobot",
+        "wallboard"
+      ],
+      "createdAt": "2026-12-29T12:36:45Z",
+      "updated": "2026-12-29T23:20:38Z",
+      "publishedAt": "2026-12-29T23:29:17Z",
       "image": {
-        "key": "nextgen-putt-25abc2e0941f",
-        "source": "https://caripson.github.io/NEXTGEN-PUTT/",
-        "kind": "capture",
-        "width": 1280,
+        "key": "nocloop-de29168064f9",
+        "source": "https://caripson.github.io/NocLoop/screens/incident-en.webp",
+        "kind": "open-graph",
+        "width": 1600,
         "height": 900,
         "widths": [
           400,
           640,
           960,
-          1280
+          1448
         ],
-        "checked": 1798435951928
+        "checked": 1798594657064
+      }
+    },
+    {
+      "id": "nextgen-putt",
+      "repo": "NEXTGEN-PUTT",
+      "title": "NEXTGEN PUTT",
+      "url": "https://caripson.github.io/NEXTGEN-PUTT/",
+      "source": "https://github.com/Caripson/NEXTGEN-PUTT",
+      "description": "Play 18 holes of mini golf from Tylösand to Rio.",
+      "technology": [
+        "TypeScript",
+        "Three.js"
+      ],
+      "topics": [],
+      "createdAt": "2026-12-27T10:48:53Z",
+      "updated": "2026-12-30T01:26:10Z",
+      "detail": "Build a hole in Course Studio and challenge your friends.",
+      "imageAlt": "A golf ball on the wooden tee in Krabi, facing the ninth hole as the sun sets over the water",
+      "background": "#092438",
+      "accent": "#FF705F",
+      "theme": "dark",
+      "layout": "landscape",
+      "platform": "Web",
+      "imageSetting": "src/welcome/pictures/krabi.webp",
+      "publishedAt": "2026-12-27T12:39:01Z",
+      "image": {
+        "key": "nextgen-putt-ffe13bbb5e67",
+        "source": "https://raw.githubusercontent.com/Caripson/NEXTGEN-PUTT/main/src/welcome/pictures/krabi.webp",
+        "kind": "configured",
+        "width": 2112,
+        "height": 1255,
+        "widths": [
+          400,
+          640,
+          960,
+          1448
+        ],
+        "checked": 1798594655192
       }
     },
     {
