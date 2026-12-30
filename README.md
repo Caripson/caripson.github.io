@@ -33,6 +33,7 @@ Use the exact repository name as a key in [data/projects.json](data/projects.jso
 | --- | --- |
 | `title`, `description`, `detail` | Editorial name, summary and optional supporting copy |
 | `platform`, `technology` | Platform label and an ordered array of technology labels |
+| `license` | Project licence label, linked to the repository’s `LICENSE` file on `main`. [NEXTGEN PUTT](https://github.com/Caripson/NEXTGEN-PUTT/blob/main/LICENSE) uses GPLv3. |
 | `url` | Override the public project URL, subject to validation |
 | `image`, `icon`, `imageAlt` | Repository-relative paths on the default branch or public image URLs, plus descriptive alternative text |
 | `background`, `accent`, `theme` | Six-digit hex colors and a `light` or `dark` art foreground |

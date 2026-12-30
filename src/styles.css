@@ -324,6 +324,14 @@ a:hover svg { transform: translate(2px, -2px); }
   letter-spacing: -.025em;
 }
 
+.project-meta a {
+  display: inline-block;
+  padding-block: 6px;
+  margin-block: -6px;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
 .featured .project-meta {
   margin-top: 23px;
   color: var(--feature-secondary);

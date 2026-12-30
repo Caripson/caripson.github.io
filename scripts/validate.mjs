@@ -114,7 +114,14 @@ try {
   const offline = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 375, height: 812 } });
   await offline.goto(server.url);
   assert.equal(await offline.locator('article.project').count(), cards);
-  assert.equal(await offline.locator('article.project a').count(), cards * 2);
+  const projectLinks = await offline.locator('article.project').evaluateAll(nodes => nodes.map(node => ({
+    actions: [...node.querySelectorAll('a:not([rel="license"])')].map(a => a.getAttribute('href')),
+    licenses: [...node.querySelectorAll('a[rel="license"]')].map(a => a.getAttribute('href'))
+  })));
+  assert.deepEqual(projectLinks, list.itemListElement.map(({ item }) => ({
+    actions: [item.url, item.sameAs],
+    licenses: item.license ? [item.license] : []
+  })));
   assert(await offline.locator('.featured img[fetchpriority]').isVisible());
   assert.equal(await offline.locator('.theme-toggle').isVisible(), false);
 

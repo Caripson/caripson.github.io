@@ -45,12 +45,15 @@ function card(project, featured = false, solo = false) {
   const heading = 'project-' + project.id.replace(/\./g, '-');
   const treatment = treatments.has(project.imageTreatment) ? project.imageTreatment : 'framed';
   const radio = project.id === 'menyradio';
-  const meta = [...new Set([project.platform, ...(project.technology || [])].filter(Boolean))].join(' · ');
+  const labels = [...new Set([project.platform, ...(project.technology || [])].filter(Boolean))].map(e);
+  if (project.license) {
+    labels.push(`<a href="${e(project.source)}/blob/main/LICENSE" rel="license" aria-label="${e(project.license)} license for ${e(project.title)}">${e(project.license)}</a>`);
+  }
   const headingContent = `${project.iconFile ? `<img class="app-icon" src="/media/${e(project.iconFile)}" width="52" height="52" alt=""${featured ? '' : ' loading="lazy"'}>` : ''}
     <h2 id="${heading}">${e(project.title)}</h2>
     ${project.description ? `<p class="project-description">${e(project.description)}</p>` : ''}`;
   const info = `${project.detail ? `<p class="project-detail">${e(project.detail)}</p>` : ''}
-    ${meta ? `<p class="project-meta">${e(meta)}</p>` : ''}
+    ${labels.length ? `<p class="project-meta">${labels.join(' · ')}</p>` : ''}
     <div class="project-links">
       ${link(project.url, featured ? `Explore ${project.title}` : 'Visit site', featured ? 'project-primary' : 'text-link', featured ? undefined : `Visit site for ${project.title}`)}
       ${link(project.source, 'View source', 'text-link source-link', `View source for ${project.title} on GitHub`)}
@@ -90,6 +93,7 @@ function structured(projects) {
         itemListElement: projects.map((project, index) => ({
           '@type': 'ListItem', position: index + 1, item: {
             '@type': 'SoftwareApplication', name: project.title, url: project.url, sameAs: project.source,
+            license: project.license ? project.source + '/blob/main/LICENSE' : undefined,
             description: project.description || undefined, operatingSystem: project.platform || undefined,
             image: origin + `media/${project.image.key}-${project.image.widths.at(-1)}.webp`
           }
