@@ -1,4 +1,20 @@
 {
+  "NEXTGEN-PUTT": {
+    "title": "NEXTGEN PUTT",
+    "description": "Play 18 holes of mini golf from Tylösand to Rio.",
+    "detail": "Build a hole in Course Studio and challenge your friends.",
+    "image": "src/welcome/pictures/krabi.webp",
+    "imageAlt": "A golf ball on the wooden tee in Krabi, facing the ninth hole as the sun sets over the water",
+    "background": "#092438",
+    "accent": "#FF705F",
+    "theme": "dark",
+    "layout": "landscape",
+    "platform": "Web",
+    "technology": [
+      "TypeScript",
+      "Three.js"
+    ]
+  },
   "Menyradio": {
     "title": "Menyradio",
     "description": "Swedish radio, right in your menu bar.",
