@@ -22,7 +22,7 @@
         "wallboard"
       ],
       "createdAt": "2026-12-29T12:36:45Z",
-      "updated": "2026-12-29T23:20:38Z",
+      "updated": "2026-12-30T12:32:02Z",
       "publishedAt": "2026-12-29T23:29:17Z",
       "image": {
         "key": "nocloop-de29168064f9",
@@ -36,7 +36,7 @@
           960,
           1448
         ],
-        "checked": 1798594657064
+        "checked": 1798642267149
       }
     },
     {
@@ -52,8 +52,9 @@
       ],
       "topics": [],
       "createdAt": "2026-12-27T10:48:53Z",
-      "updated": "2026-12-30T01:26:10Z",
-      "detail": "Build a hole in Course Studio and challenge your friends.",
+      "updated": "2026-12-30T14:42:34Z",
+      "detail": "Invite friends to a private round, find a 1v1 match online or build a hole in Course Studio.",
+      "license": "GPLv3",
       "imageAlt": "A golf ball on the wooden tee in Krabi, facing the ninth hole as the sun sets over the water",
       "imageTreatment": "matte",
       "background": "#092438",
@@ -75,7 +76,7 @@
           960,
           1448
         ],
-        "checked": 1798594655192
+        "checked": 1798642266927
       }
     },
     {
