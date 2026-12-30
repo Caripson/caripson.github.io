@@ -5,6 +5,7 @@
     "detail": "Build a hole in Course Studio and challenge your friends.",
     "image": "src/welcome/pictures/krabi.webp",
     "imageAlt": "A golf ball on the wooden tee in Krabi, facing the ninth hole as the sun sets over the water",
+    "imageTreatment": "matte",
     "background": "#092438",
     "accent": "#FF705F",
     "theme": "dark",
